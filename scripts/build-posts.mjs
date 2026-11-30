@@ -16,6 +16,16 @@ function git(args) {
   return execFileSync('git', args, {encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore']}).trim();
 }
 
+if (process.env.CF_PAGES === '1') {
+  try {
+    if (git(['rev-parse', '--is-shallow-repository']) === 'true') {
+      execFileSync('git', ['fetch', '--unshallow', '--no-tags', 'origin'], {stdio: 'ignore', timeout: 45000});
+    }
+  } catch {
+    console.warn('Histórico editorial incompleto; lastmod usará datas explícitas ou a data de publicação quando necessário.');
+  }
+}
+
 function editorialUpdate(filename, current, publishedAt) {
   // Compare committed editorial content. Formatting of YAML, scheduling and status alone do not count.
   const file = `src/content/posts/${filename}`;
