@@ -181,7 +181,12 @@ def audit(export, check_agents, snapshot):
                       f"{url}: missing article structured data")
                 check("journal-article-content" in html and "<p>" in html, f"{url}: no article body")
             for href in page.anchors:
-                target = urldefrag(urljoin(url, href)).url
+                target, fragment = urldefrag(urljoin(url, href))
+                if target == ORIGIN + "/cdn-cgi/l/email-protection" and re.fullmatch(r"[0-9a-f]+", fragment):
+                    # Cloudflare decodes this token into a mailto link in the browser.
+                    check("/cdn-cgi/scripts/" in html and "email-decode.min.js" in html,
+                          f"{url}: Cloudflare email decoder is missing")
+                    continue
                 if urlsplit(target).netloc == urlsplit(ORIGIN).netloc and target not in url_set:
                     links.add(target)
         for url, (code, headers, _) in zip(sorted(links), pool.map(get, sorted(links))):
