@@ -20,7 +20,7 @@ export type JournalBlock =
 export type JournalPost = {
   title: string; slug: string; summary: string; category: JournalCategory;
   date: string; // YYYY-MM-DD; para posts publicados, use a data real da publicação.
-  updatedAt?: string; // YYYY-MM-DD; somente quando o artigo tiver sido atualizado.
+  updatedAt?: string; // Data ISO ou instante da última alteração editorial substancial.
   publishAt?: string; // Horário absoluto gerado de publish_at em America/Fortaleza.
   status: 'draft' | 'published'; content: JournalBlock[];
   cover?: {src: string; alt: string; width: number; height: number; position?: string};

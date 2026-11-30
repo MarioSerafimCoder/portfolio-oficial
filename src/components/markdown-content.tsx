@@ -21,10 +21,10 @@ export function MarkdownContent({tree,title}:{tree:MarkdownNode;title:string}){
    case 'text':return node.value;
    case 'paragraph':return node.children?.length===1&&node.children[0].type==='image'?render(node.children[0],key):<p key={key}>{children}</p>;
    case 'heading':{
-    if(node.depth===1&&text(node)===title)return null;
+    if(!text(node).trim() || (node.depth===1&&text(node)===title))return null;
     const base=text(node).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'section';
     const count=(headings.get(base)||0)+1;headings.set(base,count);
-    return createElement(`h${Math.min(6,node.depth||2)}`,{key,id:node.id||(count===1?base:`${base}-${count}`)},children);
+    return createElement(`h${Math.max(2,Math.min(6,node.depth||2))}`,{key,id:node.id||(count===1?base:`${base}-${count}`)},children);
    }
    case 'strong':return <strong key={key}>{children}</strong>;
    case 'emphasis':return <em key={key}>{children}</em>;
@@ -52,7 +52,7 @@ export function MarkdownContent({tree,title}:{tree:MarkdownNode;title:string}){
    }
    case 'image':case 'imageReference':{
     const destination=node.type==='image'?node:definitions.get(node.identifier?.toLowerCase()||'');const src=safeUrl(destination?.url);
-    return src?<figure key={key}><JournalImage src={src} alt={node.alt||''} width={1200} height={800} sizes="(max-width:700px) 100vw, 740px"/>{destination?.title&&<figcaption>{destination.title}</figcaption>}</figure>:null;
+    return src?<figure key={key}><JournalImage src={src} alt={node.alt||destination?.alt||''} width={1200} height={800} sizes="(max-width:700px) 100vw, 740px"/>{destination?.title&&<figcaption>{destination.title}</figcaption>}</figure>:null;
    }
    // Raw HTML/MDX is retained as literal source, never executed as visitor code.
    case 'html':return /^<\/?u>$/i.test(node.value?.trim()||'')?null:<pre key={key} tabIndex={0}><code>{node.value}</code></pre>;

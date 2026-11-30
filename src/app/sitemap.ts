@@ -1,14 +1,31 @@
 import type {MetadataRoute} from 'next';
-export const dynamic='force-static';
 import {projects} from '@/content/projects';
-import {publishedJournalPosts,publishedJournalCategories,indexJournal} from '@/content/journal';
+import {publishedJournalPosts, publishedJournalCategories, indexJournal} from '@/content/journal';
 import {languagePeer} from '@/i18n/routes';
-export default function sitemap():MetadataRoute.Sitemap{
- const origin=(process.env.NEXT_PUBLIC_SITE_URL||'https://marioserafim.com.br').replace(/\/$/,'');
- const paths=['/','/projetos','/sobre','/contato','/privacidade',...(indexJournal?['/blog',...publishedJournalCategories.map(category=>`/blog/categoria/${category}`)]:[]),...projects.map(project=>`/projetos/${project.slug}`),...publishedJournalPosts.map(post=>`/blog/${post.slug}`)];
- return paths.flatMap(path=>{
-  const en=languagePeer(path,'en');
-  const languages={'pt-BR':origin+(path==='/'?'':path),...(en?{en:origin+en}:{}),'x-default':origin+(path==='/'?'':path)};
-  return [path,...(en?[en]:[])].map(url=>({url:origin+(url==='/'?'':url),changeFrequency:'monthly' as const,priority:path==='/'?1:.7,alternates:{languages}}));
- });
+import {siteOrigin} from '@/lib/site-origin';
+
+export const dynamic = 'force-static';
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const pages = ['/', '/projetos', '/sobre', '/contato', '/privacidade', ...projects.map(project => `/projetos/${project.slug}`)];
+  const translatedBlog = publishedJournalPosts.some(post => post.translations?.en);
+  if (indexJournal) pages.push('/blog', ...publishedJournalCategories.map(category => `/blog/categoria/${category}`));
+
+  const entries = [
+    ...pages.map(path => ({path, lastModified: path === '/privacidade' ? '2026-11-03' : undefined})),
+    ...publishedJournalPosts.map(post => ({path: `/blog/${post.slug}`, lastModified: post.updatedAt || post.publishAt || post.date})),
+  ];
+
+  return entries.flatMap(({path, lastModified}) => {
+    const en = path === '/blog' && !translatedBlog ? undefined : languagePeer(path, 'en');
+    const ptUrl = new URL(path, siteOrigin).href;
+    const enUrl = en && new URL(en, siteOrigin).href;
+    const languages = {'pt-BR': ptUrl, ...(enUrl && {en: enUrl}), 'x-default': ptUrl};
+
+    return [ptUrl, ...(enUrl ? [enUrl] : [])].map(url => ({
+      url,
+      ...(lastModified && {lastModified}),
+      alternates: {languages},
+    }));
+  });
 }

@@ -18,6 +18,7 @@ export function PerceptionHero({ children }: {
     useEffect(() => {
         let cancelled = false;
         let started = false;
+        let idle = 0;
         const reduced = matchMedia('(prefers-reduced-motion: reduce)');
         const load = () => {
             if (started || cancelled || reduced.matches)
@@ -33,12 +34,16 @@ export function PerceptionHero({ children }: {
                 scene.current.progress(progress.current.value);
             }).catch(() => { });
         };
+        const scheduleScene = () => {
+            if ('requestIdleCallback' in window) idle = window.requestIdleCallback(load, {timeout: 1500});
+            else load();
+        };
         const observer = new IntersectionObserver(entries => {
             if (!entries[0].isIntersecting)
                 return;
             observer.disconnect();
-            // Start the living sculpture on entry, including touch devices.
-            load();
+            if (document.readyState === 'complete') scheduleScene();
+            else window.addEventListener('load', scheduleScene, {once: true});
         }, { rootMargin: '100px' });
         if (root.current)
             observer.observe(root.current);
@@ -46,7 +51,7 @@ export function PerceptionHero({ children }: {
         root.current?.addEventListener('pointerdown', load, { passive: true });
         reduced.addEventListener('change', load);
         const hero = root.current;
-        return () => { cancelled = true; observer.disconnect(); window.removeEventListener('scroll', load); hero?.removeEventListener('pointerdown', load); reduced.removeEventListener('change', load); scene.current?.dispose(); scene.current = null; };
+        return () => { cancelled = true; observer.disconnect(); if (idle) window.cancelIdleCallback(idle); window.removeEventListener('load', scheduleScene); window.removeEventListener('scroll', load); hero?.removeEventListener('pointerdown', load); reduced.removeEventListener('change', load); scene.current?.dispose(); scene.current = null; };
     }, []);
     useEffect(() => {
         const button = root.current?.querySelector<HTMLElement>('.perception-support .pill');

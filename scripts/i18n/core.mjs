@@ -47,7 +47,8 @@ export function prepareDocument({id, data = {}, body, strings}) {
       if(node.title)add(`image:${index++}:title`,node.title,text=>{node.title=text;});
     }
   });
-  const sourceHash=hash({data,body,strings});
+  const {updated_at: _editorialDate, ...translationData} = data;
+  const sourceHash=hash({data:translationData,body,strings});
   return {id,sourceHash,segments,tree,fields, originalTree:structuredClone(tree), render(){
     if(tree){
       if(hash(skeleton(tree))!==hash(skeleton(this.originalTree)))throw new Error('TRANSLATION_STRUCTURE_CHANGED');

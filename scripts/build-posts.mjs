@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {execFileSync} from 'node:child_process';
 import matter from 'gray-matter';
 import {marked} from 'marked';
 import {parseYaml, publicationTime} from '../cloudflare/publication.mjs';
@@ -7,6 +8,35 @@ import {prepareDocument} from './i18n/core.mjs';
 import {markdownTree} from './i18n/markdown.mjs';
 
 const root=path.join(process.cwd(),'src/content/posts');
+const readPost = text => matter(text.replace(/\r\n?/g, '\n'), {engines: {yaml: parseYaml}});
+const editorialFields = ['title', 'summary', 'category', 'cover', 'cover_alt', 'seo_title', 'seo_description'];
+const editorialContent = ({data, content}) => JSON.stringify([editorialFields.map(field => data[field] ?? ''), content.trim()]);
+
+function git(args) {
+  return execFileSync('git', args, {encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore']}).trim();
+}
+
+function editorialUpdate(filename, current, publishedAt) {
+  // Compare committed editorial content. Formatting of YAML, scheduling and status alone do not count.
+  const file = `src/content/posts/${filename}`;
+  try {
+    const revisions = git(['log', '--format=%H%x09%cI', '--', file]).split('\n').filter(Boolean);
+    let currentContent = editorialContent(current);
+    for (const [index, revision] of revisions.entries()) {
+      const [sha] = revision.split('\t');
+      const previousContent = editorialContent(readPost(git(['show', `${sha}:${file}`])));
+      if (previousContent !== currentContent && index > 0) {
+        const [, changedAt] = revisions[index - 1].split('\t');
+        if (Date.parse(changedAt) > Date.parse(publishedAt) && Date.parse(changedAt) <= Date.now()) return changedAt;
+        return undefined;
+      }
+      currentContent = previousContent;
+    }
+  } catch (error) {
+    // Exported source archives and shallow checkouts may not have an earlier revision.
+    if (!error.status && error.code !== 'ENOENT') throw error;
+  }
+}
 const categories=new Set(['identidade-visual','branding','direcao-de-arte','processo','tecnologia','referencias']);
 const blocksFrom=(tokens)=>tokens.flatMap(token=>{
   if(token.type==='heading' && (token.depth===2||token.depth===3))return [{type:'heading',level:token.depth,text:token.text}];
@@ -28,7 +58,8 @@ const translations=fs.existsSync(translationFile)?JSON.parse(fs.readFileSync(tra
 for(const filename of fs.readdirSync(root).filter(name=>name.endsWith('.md')).sort()){
   const slug=filename.slice(0,-3);
   if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)||slug==='exemplo-de-leitura')throw Error(`Slug inválido ou reservado: ${slug}`);
-  const {data,content}=matter(fs.readFileSync(path.join(root,filename),'utf8'), {engines: {yaml: parseYaml}});
+  const source = readPost(fs.readFileSync(path.join(root,filename),'utf8'));
+  const {data,content} = source;
   if(!data.title||!data.summary||!categories.has(data.category)||!['draft','published'].includes(data.status))throw Error(`Metadados inválidos: ${filename}`);
   if(data.demo!==undefined&&typeof data.demo!=='boolean')throw Error(`demo deve ser true ou false: ${filename}`);
   if(data.tags!==undefined&&(!Array.isArray(data.tags)||data.tags.some(tag=>typeof tag!=='string'||!tag.trim())))throw Error(`tags deve ser uma lista de textos: ${filename}`);
@@ -40,12 +71,20 @@ for(const filename of fs.readdirSync(root).filter(name=>name.endsWith('.md')).so
   }
   if(data.status==='published'&&!publishAt)throw Error(`Artigo publicado sem publish_at: ${filename}`);
   if(data.status!=='published'||Date.parse(publishAt)>Date.now())continue;
+  const declaredUpdate = data.updated_at;
+  if (declaredUpdate && (typeof declaredUpdate !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(declaredUpdate) ||
+      !Number.isFinite(Date.parse(declaredUpdate)) || new Date(declaredUpdate).toISOString().slice(0, 10) !== declaredUpdate ||
+      declaredUpdate < date || declaredUpdate > new Date().toISOString().slice(0, 10))) {
+    throw Error(`updated_at inválido: ${filename}`);
+  }
+  const inferredUpdate = editorialUpdate(filename, source, publishAt);
+  const updatedAt = [declaredUpdate, inferredUpdate].filter(Boolean).sort().at(-1);
   if(data.cover && !String(data.cover).startsWith('/media/blog/'))throw Error(`Imagem de capa inválida: ${filename}`);
   const coverPosition=String(data.cover_position||'').trim();
   if(coverPosition&&!/^(?:(?:left|center|right|\d{1,3}%)(?:\s+(?:top|center|bottom|\d{1,3}%))?|(?:top|center|bottom))$/.test(coverPosition))throw Error(`cover_position inválido: ${filename}`);
   const translation=translations[slug];
   const validTranslation=translation&&translation.sourceHash===prepareDocument({id:`post:${slug}`,data,body:content}).sourceHash;
-  posts.push({slug,title:data.title,summary:data.summary,category:data.category,status:'published',date,publishAt,...(data.demo?{demo:true}:{}),...(data.tags?.length?{tags:data.tags.map(tag=>tag.trim())}:{}),seo:{title:data.seo_title||undefined,description:data.seo_description||undefined},cover:data.cover?{src:data.cover,alt:data.cover_alt||data.title,width:1200,height:800,position:coverPosition||undefined}:undefined,content:blocksFrom(marked.lexer(content)),markdownTree:markdownTree(content),...(validTranslation?{translations:{en:{title:translation.title,summary:translation.summary,seo:{title:translation.seo_title||translation.title,description:translation.seo_description||translation.summary},coverAlt:translation.cover_alt||translation.title,...(translation.tags?.length?{tags:translation.tags}:{}),content:blocksFrom(marked.lexer(translation.body)),markdownTree:markdownTree(translation.body,content)}}}:{})});
+  posts.push({slug,title:data.title,summary:data.summary,category:data.category,status:'published',date,publishAt,...(updatedAt?{updatedAt}:{}),...(data.demo?{demo:true}:{}),...(data.tags?.length?{tags:data.tags.map(tag=>tag.trim())}:{}),seo:{title:data.seo_title||undefined,description:data.seo_description||undefined},cover:data.cover?{src:data.cover,alt:data.cover_alt||data.title,width:1200,height:800,position:coverPosition||undefined}:undefined,content:blocksFrom(marked.lexer(content)),markdownTree:markdownTree(content),...(validTranslation?{translations:{en:{title:translation.title,summary:translation.summary,seo:{title:translation.seo_title||translation.title,description:translation.seo_description||translation.summary},coverAlt:translation.cover_alt||translation.title,...(translation.tags?.length?{tags:translation.tags}:{}),content:blocksFrom(marked.lexer(translation.body)),markdownTree:markdownTree(translation.body,content)}}}:{})});
 }
 fs.writeFileSync('src/content/journal-generated.json',JSON.stringify(posts,null,2)+'\n');
 const commentSlugs=posts.filter(post=>!post.demo).map(post=>post.slug).sort();
