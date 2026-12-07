@@ -6,11 +6,13 @@ import {JournalImage} from './journal-image';
 import { useEffect, useState } from 'react';
 import { useSiteTranslation } from '@/i18n/use-translation';
 import { formatJournalDateLocale, journalCategoryLabels, journalCopy, journalPostForLocale } from '@/content/journal-i18n';
-import { readingMinutes, type JournalCategory, type JournalPost } from '@/content/journal';
+import {readingMinutes} from '@/content/journal-display';
+import type {JournalCategory, JournalPost} from '@/content/journal';
 import { trackEvent } from '@/lib/analytics';
 import { useJournalPreferences } from './journal-preferences';
 import { Newsletter } from './newsletter';
 import { FortuneCookie } from './fortune-cookie';
+import {categoryIntroductions} from '@/content/journal-taxonomy';
 
 function normalize(value: string) {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase().trim();
@@ -54,8 +56,8 @@ function EditorialCard({ post, index, locale, readLabel, variant }: {
     <a href={i18nHref(`/blog/${post.slug}`)} onClick={() => trackEvent('journal_article_open', { placement: 'index', slug: post.slug, category: post.category })}>
       <span className="journal-editorial-cover">
         {post.cover ? <JournalImage src={journalCoverUrl(post.cover.src)} alt={view.coverAlt || post.cover.alt} width={post.cover.width} height={post.cover.height}
-          sizes={variant === 'featured' ? '(max-width: 700px) calc(100vw - 2 * var(--gutter)), (max-width: 1100px) 52vw, 760px' : '(max-width: 700px) calc(100vw - 2 * var(--gutter)), (max-width: 1100px) 48vw, 620px'}
-          style={{ objectPosition: post.cover.position || 'center' }} {...(variant === 'featured' ? { preload: true } : {})} /> : <EditorialArtwork index={index} />}
+          sizes={variant === 'featured' ? '(max-width: 700px) calc(100vw - 48px), (max-width: 1100px) 52vw, 760px' : '(max-width: 700px) calc(100vw - 48px), (max-width: 1100px) 48vw, 620px'}
+          style={{ objectPosition: post.cover.position || 'center' }} {...(variant === 'featured' ? { preload: true } : {fetchPriority: 'low' as const})} /> : <EditorialArtwork index={index} />}
       </span>
       <span className="journal-editorial-copy">
         <span className="journal-editorial-meta">
@@ -115,10 +117,10 @@ export function JournalIndex({ posts, activeCategory }: {
         <div className="journal-masthead-title">
           <div>
             <span className="eyebrow">{i18nText(copy.eyebrow)} {i18nText(copy.location)}</span>
-            <h1 id="journal-index-title">{i18nText('Pausa do ')}<em>{i18nText('café')}</em></h1>
+            <h1 id="journal-index-title" className={activeCategory ? 'journal-category-title' : undefined}>{activeCategory ? journalCategoryLabels[locale][activeCategory] : <>{i18nText('Pausa do ')}<em>{i18nText('café')}</em></>}</h1>
           </div>
           <div className="journal-masthead-description">
-            <p>{i18nText(copy.intro)}</p>
+            <p>{activeCategory ? categoryIntroductions[locale][activeCategory] : i18nText(copy.intro)}</p>
           </div>
         </div>
 

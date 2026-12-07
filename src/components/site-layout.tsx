@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from 'next';
-import localFont from 'next/font/local';
 import {Header,Footer,MotionObserver} from '@/components/shell';
 import {JournalPreferencesProvider,SiteSkipLink} from '@/components/journal-preferences';
 import {site} from '@/content/site';
@@ -13,12 +12,11 @@ import '@/app/editorial.css';
 import '@/app/perception.css';
 import '@/app/scenography.css';
 import '@/app/animated-logo.css';
+import '@/app/fonts.css';
 import {ChapterReveals} from '@/components/chapter-reveals';
 import {SpatialMotion} from '@/components/spatial-motion';
 import {AnalyticsProvider} from '@/components/analytics-provider';
-const serif=localFont({src:[{path:'../../public/fonts/instrument-serif-regular.woff2',weight:'400',style:'normal'},{path:'../../public/fonts/instrument-serif-italic.woff2',weight:'400',style:'italic'}],variable:'--font-serif',display:'swap'});
-const sans=localFont({src:[{path:'../../public/fonts/aglet-sans-variable.otf',weight:'100 900',style:'normal'},{path:'../../public/fonts/aglet-sans-variable-italic.otf',weight:'100 900',style:'italic'}],variable:'--font-sans',display:'swap',preload:false});
-export const fontClassName=`${serif.variable} ${sans.variable}`;
+export const fontClassName='site-fonts';
 const configuredUrl=process.env.NEXT_PUBLIC_SITE_URL||'https://marioserafim.com.br';
 export const metadata:Metadata={
  metadataBase:new URL(configuredUrl||'http://localhost:3000'),

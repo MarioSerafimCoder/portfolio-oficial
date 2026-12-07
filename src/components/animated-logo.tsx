@@ -35,7 +35,7 @@ export function AnimatedLogo() {
 
     return (
         <div className="header-brand">
-            <Link className="animated-logo" href={i18nHref('/')} aria-label={i18nText('Mário Serafim — início')}>
+            <Link prefetch={false} className="animated-logo" href={i18nHref('/')} aria-label={i18nText('Mário Serafim — início')}>
                 <Image className="animated-logo-symbol" src="/brand/logo-icon.png" alt="" width={274} height={136} unoptimized loading="eager" />
                 <span className="animated-logo-mask" aria-hidden="true" onAnimationEnd={finishLogoIntro}>
                     <Image className="animated-logo-name" src="/brand/logo-wordmark.png" alt="" width={810} height={136} unoptimized loading="eager" />

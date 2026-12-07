@@ -71,7 +71,7 @@ export default async function JournalPost({ params, locale = "pt" }: Props & {
           url: new URL(journalCoverUrl(post.cover.src), siteOrigin).href,
         }}),
         inLanguage: locale === 'en' ? 'en' : 'pt-BR',
-        author: {'@type': 'Person', name: site.name, url: homeUrl, jobTitle: locale === 'en' ? 'Art director' : 'Diretor de arte', sameAs: [site.linkedin]},
+        author: {'@type': 'Person', '@id': `${siteOrigin}/#person`, name: site.name, url: homeUrl, jobTitle: locale === 'en' ? 'Art director' : 'Diretor de arte', sameAs: [site.linkedin]},
         isPartOf: {'@type': 'Blog', name: 'Pausa do café', url: blogUrl},
       },
       {

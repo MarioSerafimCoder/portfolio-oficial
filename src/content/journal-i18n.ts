@@ -1,4 +1,5 @@
-import {journalCategories, type JournalCategory, type JournalPost} from './journal';
+import {journalCategories} from './journal-display';
+import type {JournalCategory, JournalPost} from './journal';
 import type {JournalLocale} from '@/components/journal-preferences';
 
 export const journalCategoryLabels: Record<JournalLocale, Record<JournalCategory, string>> = {

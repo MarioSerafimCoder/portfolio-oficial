@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import ts from 'typescript';
+import * as display from '../src/content/journal-display.ts';
 
 const generated = [
   {slug: 'public-post', status: 'published', date: '2026-10-26', category: 'direcao-de-arte', tags: ['criatividade'], content: []},
@@ -16,6 +17,7 @@ function loadJournal(posts = generated) {
   const code = ts.transpileModule(source, {compilerOptions: {module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020, esModuleInterop: true}}).outputText;
   vm.runInNewContext(code, {module, exports: module.exports, require: name => {
     if (name === './journal-generated.json') return posts;
+    if (name === './journal-display') return display;
     if (name === './journal-demo-en') return {journalDemoEnglish: []};
     throw new Error(`Unexpected import: ${name}`);
   }}, {filename: 'src/content/journal.ts'});

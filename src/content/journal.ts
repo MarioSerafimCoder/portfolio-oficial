@@ -1,10 +1,7 @@
 import generatedPosts from './journal-generated.json';
 
-export const journalCategories = {
-  'identidade-visual': 'Identidade visual', branding: 'Branding',
-  'direcao-de-arte': 'Direção de arte', processo: 'Processo',
-  tecnologia: 'Tecnologia', referencias: 'Referências',
-} as const;
+export {journalCategories, readingMinutes, showJournalNavigation} from './journal-display';
+import {journalCategories} from './journal-display';
 
 export type JournalCategory = keyof typeof journalCategories;
 export type JournalInline = {text: string; href?: string};
@@ -56,7 +53,6 @@ function newestPublicationFirst(a: JournalPost, b: JournalPost) {
 
 export const publishedJournalPosts = journalPosts.filter(post => post.status === 'published' && !post.demo).sort(newestPublicationFirst);
 export const publishedJournalCategories = [...new Set(publishedJournalPosts.map(post => post.category))];
-export const showJournalNavigation = true;
 export const indexJournal = publishedJournalPosts.length >= 1;
 // Published posts and layout demos stay available on their direct routes and in
 // the public index. Sitemap, feeds and recommendations use published posts only.
@@ -77,13 +73,4 @@ export function relatedJournalPosts(post: JournalPost, candidates = publishedJou
     .sort((a, b) => b.score - a.score || b.item.date.localeCompare(a.item.date))
     .map(entry => entry.item);
   return contextual.slice(0, limit);
-}
-export function readingMinutes(post: JournalPost) {
-  const words = post.content.flatMap(block => {
-    if (block.type === 'paragraph') return [block.text ?? block.segments.map(segment => segment.text).join(' ')];
-    if (block.type === 'heading' || block.type === 'quote') return [block.text];
-    if (block.type === 'list') return block.items;
-    return [];
-  }).join(' ').trim().split(/\s+/).length;
-  return Math.max(1, Math.ceil(words / 220));
 }

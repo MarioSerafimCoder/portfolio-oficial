@@ -59,6 +59,13 @@ export function createRibbonScene(host: HTMLElement, hero: HTMLElement) {
   const geometry = ribbonGeometry(mobile ? 128 : 200);
   const positions = geometry.getAttribute('position') as THREE.BufferAttribute;
   const rest = new Float32Array(positions.array);
+  // The angular coordinate never changes: deformation always starts from rest.
+  // Cache spatial trig terms instead of recalculating them for every vertex/frame.
+  const phases = new Float64Array(positions.count * 4);
+  for (let i = 0; i < positions.count; i++) {
+    const angle = Math.atan2(rest[i * 3 + 1] / 1.18, rest[i * 3] / 1.68);
+    phases.set([Math.sin(angle * 2), Math.cos(angle * 2), Math.sin(angle * 3), Math.cos(angle * 3)], i * 4);
+  }
   positions.setUsage(THREE.DynamicDrawUsage);
   const material = new THREE.MeshStandardMaterial({color: 0xd70918, metalness: .12, roughness: .61, side: THREE.DoubleSide});
   const ribbon = new THREE.Mesh(geometry, material); scene.add(ribbon);
@@ -78,19 +85,24 @@ export function createRibbonScene(host: HTMLElement, hero: HTMLElement) {
   function deform(time: number) {
     // Always deform the original vertices: no accumulating drift or stretching.
     localPointer.copy(pointerWorld); ribbon.worldToLocal(localPointer);
+    const sin65 = Math.sin(time * .65), cos65 = Math.cos(time * .65);
+    const sin43 = Math.sin(time * .43), cos43 = Math.cos(time * .43);
+    const sin55 = Math.sin(time * .55), cos55 = Math.cos(time * .55);
+    const sin37 = Math.sin(time * .37), cos37 = Math.cos(time * .37);
     for (let i = 0; i < positions.count; i++) {
       const offset = i * 3;
       const bx = rest[offset], by = rest[offset + 1], bz = rest[offset + 2];
-      const angle = Math.atan2(by / 1.18, bx / 1.68);
-      const wave = Math.sin(angle * 3 - time * .65) * .055
-        + Math.sin(angle * 2 + time * .43) * .035;
+      const phase = i * 4;
+      const s2 = phases[phase], c2 = phases[phase + 1], s3 = phases[phase + 2], c3 = phases[phase + 3];
+      const wave = (s3 * cos65 - c3 * sin65) * .055
+        + (s2 * cos43 + c2 * sin43) * .035;
       const dx = bx - localPointer.x, dy = by - localPointer.y;
-      const influence = Math.exp(-(dx * dx + dy * dy) / 1.1) * attraction;
+      const influence = attraction === 0 ? 0 : Math.exp(-(dx * dx + dy * dy) / 1.1) * attraction;
       positions.setXYZ(i,
         bx * (1 + wave) + (localPointer.x - bx) * influence * .12,
         by * (1 + wave * .8) + (localPointer.y - by) * influence * .12,
-        bz + Math.sin(angle * 2 - time * .55) * .12
-          + Math.cos(angle * 3 + time * .37) * .045 + influence * .18);
+        bz + (s2 * cos55 - c2 * sin55) * .12
+          + (c3 * cos37 - s3 * sin37) * .045 + influence * .18);
     }
     positions.needsUpdate = true;
     geometry.computeVertexNormals();

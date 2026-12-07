@@ -1,4 +1,4 @@
 import SiteLayout,{fontClassName,metadata as baseMetadata,viewport as baseViewport} from '@/components/site-layout';
 export const metadata=baseMetadata;
 export const viewport=baseViewport;
-export default function Layout({children}:{children:React.ReactNode}){return <html lang="pt-BR" data-scroll-behavior="smooth" className={fontClassName} suppressHydrationWarning><body><SiteLayout>{children}</SiteLayout></body></html>;}
+export default function Layout({children}:{children:React.ReactNode}){return <html lang="pt-BR" data-scroll-behavior="smooth" className={fontClassName} suppressHydrationWarning><head><link rel="preload" as="font" type="font/woff2" href="/fonts/aglet-sans-variable-latin.woff2" crossOrigin="anonymous"/><link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-serif-regular-latin.woff2" crossOrigin="anonymous"/><link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-serif-italic-latin.woff2" crossOrigin="anonymous"/></head><body><SiteLayout>{children}</SiteLayout></body></html>;}

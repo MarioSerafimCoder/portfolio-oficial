@@ -20,8 +20,10 @@ function load(file, imports) {
   return module.exports;
 }
 
-const journal = load('src/content/journal.ts', {'./journal-generated.json': []});
-const copy = load('src/content/journal-i18n.ts', {'./journal': journal});
+const display = load('src/content/journal-display.ts', {});
+const journal = load('src/content/journal.ts', {'./journal-generated.json': [], './journal-display': display});
+const copy = load('src/content/journal-i18n.ts', {'./journal-display': display});
+const taxonomy = load('src/content/journal-taxonomy.ts', {});
 function render(posts, locale = 'pt') {
   const {JournalIndex} = load('src/components/journal-index.tsx', {
     react: React, 'react/jsx-runtime': jsxRuntime,
@@ -32,6 +34,8 @@ function render(posts, locale = 'pt') {
       i18nText: value => value, i18nHref: path => locale === 'en' ? `/en${path}` : path,
     })},
     '@/content/journal-i18n': copy, '@/content/journal': journal,
+    '@/content/journal-display': display,
+    '@/content/journal-taxonomy': taxonomy,
     '@/lib/analytics': {trackEvent: () => {}},
     './journal-preferences': {useJournalPreferences: () => ({locale, query: '', setQuery: () => {}})},
     './newsletter': {Newsletter: () => null}, './fortune-cookie': {FortuneCookie: () => null},

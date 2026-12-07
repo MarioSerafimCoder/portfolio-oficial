@@ -3,6 +3,7 @@ import {visibleJournalPosts,indexJournal} from '@/content/journal';
 import {JournalIndex} from '@/components/journal-index';
 import {siteOrigin} from '@/lib/site-origin';
 import {site} from '@/content/site';
+import {journalIndexPosts} from '@/lib/journal-index-posts';
 import '@/app/blog/blog.css';
 
 export const metadata: Metadata = {
@@ -26,6 +27,6 @@ export default function BlogPage({locale='pt'}:{locale?:'pt'|'en'}={}) {
   };
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(blog).replace(/</g, '\\u003c')}}/>
-    <JournalIndex posts={visibleJournalPosts.filter(post=>locale==='pt'||post.translations?.en)}/>
+    <JournalIndex posts={journalIndexPosts(visibleJournalPosts.filter(post=>locale==='pt'||post.translations?.en))}/>
   </>;
 }

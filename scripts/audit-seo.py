@@ -189,12 +189,18 @@ def audit(export, check_agents, snapshot):
                     continue
                 if urlsplit(target).netloc == urlsplit(ORIGIN).netloc and target not in url_set:
                     links.add(target)
-        for url, (code, headers, _) in zip(sorted(links), pool.map(get, sorted(links))):
+        for url, (code, headers, html) in zip(sorted(links), pool.map(get, sorted(links))):
             # A tracked internal link may legitimately use a permanent redirect.
             if code in (301, 308):
                 location = urljoin(url, headers.get("Location", ""))
                 code = 200 if location in url_set else code
             check(code == 200, f"Broken internal link: {url} (HTTP {code})")
+            if re.fullmatch(r"/(?:en/blog/category|blog/categoria)/[a-z-]+", urlsplit(url).path) and code == 200:
+                # Thin category archives remain usable, but cannot silently become
+                # indexable while their canonical URLs are omitted from the sitemap.
+                category = Page(html)
+                check("noindex" in category.meta.get("robots", "").lower(), f"{url}: omitted category lacks noindex")
+                check("nofollow" not in category.meta.get("robots", "").lower(), f"{url}: category blocks article discovery")
 
     for lang, feed, blog in (("pt", "/feed.xml", "/blog"), ("pt", "/blog/feed.xml", "/blog"),
                              ("en", "/en/feed.xml", "/en/blog")):

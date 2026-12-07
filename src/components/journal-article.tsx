@@ -5,7 +5,8 @@ import {useSiteTranslation} from '@/i18n/use-translation';
 import {JournalImage} from './journal-image';
 import {journalHeaderSummary} from '@/lib/journal-summary';
 import { journalHeadings } from '@/lib/journal-headings';
-import { readingMinutes, type JournalBlock, type JournalPost } from '@/content/journal';
+import {readingMinutes} from '@/content/journal-display';
+import type {JournalBlock, JournalPost} from '@/content/journal';
 import { formatJournalDateLocale, journalCategoryLabels, journalCopy, journalPostForLocale } from '@/content/journal-i18n';
 import { useJournalPreferences } from './journal-preferences';
 import {MarkdownContent} from './markdown-content';
@@ -55,7 +56,7 @@ export function JournalArticle({ post, latestPosts, canonicalUrl, authorPhoto }:
       <div className="journal-post-heading">
         <div className="journal-post-heading-title"><h1 lang={textLanguage}>{i18nText(view.title)}</h1></div>
         <div className="journal-post-heading-summary">
-          <span className="journal-post-category">{i18nText(journalCategoryLabels[locale][post.category])}</span>
+          <a className="journal-post-category" href={i18nHref(`/blog/categoria/${post.category}`)}>{i18nText(journalCategoryLabels[locale][post.category])}</a>
           <div className="journal-reading-meta"><time dateTime={date}>{formatJournalDateLocale(date, locale, true)}</time><span aria-hidden="true">·</span><span>{copy.reading(readTime)}</span></div>
           {headerSummary && <p lang={textLanguage}>{headerSummary}</p>}
           {i18nText(locale === 'en' && !view.translated && <p className="journal-language-note">{i18nText(copy.unavailable)}</p>)}

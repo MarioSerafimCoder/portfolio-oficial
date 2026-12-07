@@ -1,5 +1,6 @@
 node_modules/
 public/media/responsive/
+public/images/responsive/
 .next/
 out/
 .env*

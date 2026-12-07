@@ -17,9 +17,9 @@ async function walk(directory) {
   return files;
 }
 let count=0;
-for(const file of await walk(root)) {
+for(const imageRoot of [root,path.resolve('public/images')]) for(const file of await walk(imageRoot)) {
   const info=await stat(file);
-  const folder=path.join(root,'responsive',path.relative(root,file));
+  const folder=path.join(imageRoot,'responsive',path.relative(imageRoot,file));
   const fingerprint=`${info.size}:${info.mtimeMs}:${version}`;
   try{if(await readFile(path.join(folder,'.source'),'utf8')===fingerprint)continue}catch{}
   await mkdir(folder,{recursive:true});

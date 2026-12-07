@@ -5,8 +5,8 @@
       "id": "site",
       "sourceLanguage": "pt-BR",
       "targetLanguage": "en",
-      "sourceHash": "c5561de05bb9bb3dee284b79a59c6fe6e7d721fe27480c4fbb5eac81ebc5a6b4",
-      "version": 5,
+      "sourceHash": "aaf627a41c55aa9feb0d7dab2f32c33c9b321ea738d7d1ff775891f17abffa2c",
+      "version": 6,
       "renderVersion": 2,
       "translatedAt": "2026-11-03T23:51:54.045Z",
       "status": "translated",
@@ -627,7 +627,17 @@
         "PT EN — Ler esta página em português": "PT EN — Read this page in Portuguese",
         "PT EN — Read this page in English": "PT EN — Read this page in English",
         "PT — Português; tradução inglesa ainda não disponível": "PT — Portuguese; English translation is not available yet",
-        "Todos os artigos": "All articles"
+        "Todos os artigos": "All articles",
+        "Brasil": "Brazil",
+        "Ceará": "Ceará",
+        "Fortaleza": "Fortaleza",
+        "Design gráfico": "Graphic design",
+        "Diretor de arte e designer gráfico em Fortaleza": "Art director and graphic designer in Fortaleza",
+        "Direção de arte, identidade visual e branding": "Art direction, visual identity and branding",
+        "Mário Serafim | Direção de arte e design em Fortaleza": "Mário Serafim | Art direction and design in Fortaleza",
+        "Mário Serafim: direção de arte, design gráfico, identidade visual e branding em Fortaleza, com projetos para marcas no Brasil. Conheça o portfólio.": "Mário Serafim: art direction, graphic design, visual identity and branding in Fortaleza, with projects for brands in Brazil. Explore the portfolio.",
+        "Serviços de design": "Design services",
+        "Sou Mário Serafim, diretor de arte e designer gráfico em Fortaleza. Trabalho com identidade visual, branding, campanhas e experiências digitais para marcas no Brasil. Gosto de marcas que têm algo a dizer e de encontrar uma forma de fazer isso sem parecer todo mundo.": "I’m Mário Serafim, an art director and graphic designer in Fortaleza. I work on visual identity, branding, campaigns and digital experiences for brands in Brazil. I like brands that have something to say and finding a way to express it without looking like everyone else."
       }
     },
     "post:design-nao-e-so-o-que-voce-ve": {
@@ -4290,6 +4300,66 @@
     },
     "1aa3302999b8c854363f1f77d898906aa0fa7b1d0908eb75493d04db86e09598": {
       "text": "All articles",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "e8e499f31218a2ffc455598decea750d7e64ff2aca9def36b9b0ce33bef08a0a": {
+      "text": "Brazil",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "177e98ec3bdff8205ad6250f1dec9fb4d0efa1f6473295cba90ad9366291e770": {
+      "text": "Ceará",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "cf6d79f7260a542d3cd80f5421c3adc3e0149705ee5495d6de31684ad927627a": {
+      "text": "Fortaleza",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "7e04bc14305d254eda666d3ab2088c1f13d8aaea61c8432164d9f8fefb136888": {
+      "text": "Graphic design",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "af1a93eca0734a28d21d1fdf64ce73744ab6b01fc8275e64eb01c53949ce5e41": {
+      "text": "Art director and graphic designer in Fortaleza",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "9e10829d8bc9a0892fc9741718053edf507ba691cf4eae294f414187f763fc23": {
+      "text": "Art direction, visual identity and branding",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "9a2f25ccdcae5af3325f0d82e95eb60379bf540187437c5641a261bd1d805864": {
+      "text": "Mário Serafim | Art direction and design in Fortaleza",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "f233d1d8edb1ddb6cbc779f280f5ea7fa724bb704136507b9519a79a2f1a7abb": {
+      "text": "Mário Serafim: art direction, graphic design, visual identity and branding in Fortaleza, with projects for brands in Brazil. Explore the portfolio.",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "9a7c0b6482e97c6b94eadecb3036f4e9f26f04224ba823c92e03ab9177dfaf42": {
+      "text": "Design services",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "111ef352e178daf302bebd6dc909c8e260b5b07e276686336ab00b50e4f49d99": {
+      "text": "I’m Mário Serafim, an art director and graphic designer in Fortaleza. I work on visual identity, branding, campaigns and digital experiences for brands in Brazil. I like brands that have something to say and finding a way to express it without looking like everyone else.",
       "engine": "manual-editorial-review",
       "reviewed": true,
       "provenance": "manual-editorial-v1"

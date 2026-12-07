@@ -415,6 +415,7 @@
 }
 .journal-newsletter-home{margin-top:0}
 .journal-complete-archive{padding-block:24px;border-top:1px solid var(--rule)}
+.journal-masthead-title h1.journal-category-title{font-size:clamp(44px,7vw,88px);white-space:normal;line-height:.96}
 .journal-complete-archive summary{cursor:pointer;font-size:14px;min-height:44px;padding-block:12px}
 .journal-complete-archive ol{padding-left:24px;margin:12px 0}
 .journal-complete-archive a{display:inline-block;padding-block:8px;text-decoration:underline;text-underline-offset:4px}

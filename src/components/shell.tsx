@@ -14,7 +14,7 @@ import { JournalHeaderTools } from './journal-header-tools';
 import { useJournalPreferences } from './journal-preferences';
 import { ThemeToggle } from './theme-toggle';
 import { SocialLinks } from './social-links';
-import { showJournalNavigation } from '@/content/journal';
+import { showJournalNavigation } from '@/content/journal-display';
 import { WhatsAppFloating } from './whatsapp-link';
 import { WhatsAppLink } from './whatsapp-link';
 import { createSpring } from '@/lib/motion';
