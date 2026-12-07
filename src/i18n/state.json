@@ -5,8 +5,8 @@
       "id": "site",
       "sourceLanguage": "pt-BR",
       "targetLanguage": "en",
-      "sourceHash": "ceefeb3de390f20497e9fb4ee4e68cf1f724f9bb33a7829abe0d623ffed8d297",
-      "version": 4,
+      "sourceHash": "c5561de05bb9bb3dee284b79a59c6fe6e7d721fe27480c4fbb5eac81ebc5a6b4",
+      "version": 5,
       "renderVersion": 2,
       "translatedAt": "2026-11-03T23:51:54.045Z",
       "status": "translated",
@@ -620,7 +620,14 @@
         "Neste texto": "In this article",
         "Article contents": "Article contents",
         "Resumo do artigo": "Article summary",
-        "Article summary": "Article summary"
+        "Article summary": "Article summary",
+        "All articles": "All articles",
+        "Arquivo completo de artigos": "Complete article archive",
+        "Complete article archive": "Complete article archive",
+        "PT EN — Ler esta página em português": "PT EN — Read this page in Portuguese",
+        "PT EN — Read this page in English": "PT EN — Read this page in English",
+        "PT — Português; tradução inglesa ainda não disponível": "PT — Portuguese; English translation is not available yet",
+        "Todos os artigos": "All articles"
       }
     },
     "post:design-nao-e-so-o-que-voce-ve": {
@@ -4242,6 +4249,48 @@
     "ccd8439829ae4636ae8ed1c6f01b99b0bdbf9bcee2968eb39b5bdfc6d3c69aba": {
       "text": "Sometimes the best decision is to do the opposite of what everyone else is doing.",
       "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "f34a37792a0e0ec55c4d6d81a6ddd236b223e2f7fdfce95364b18aa7fcf4a994": {
+      "text": "All articles",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "4caae9cc45a6341482802309f7c445a266a5050e48496430e352b4f6dc636e93": {
+      "text": "Complete article archive",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "145c46cc6280d6b086dd3f8e7b21a7d3e7b0ba71093737a6beb3850b169629cf": {
+      "text": "Complete article archive",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "f4cbdaf99e4ddb5dea02983efd192bf67cec4692f74f84c7614f5a1db9d4d3ed": {
+      "text": "PT EN — Read this page in Portuguese",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "f08dff11126419f3d90cb9bf58bf951c9db291f1db619c3d2a6f6122e0a847a6": {
+      "text": "PT EN — Read this page in English",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "4fb5d7a76dda5913b1a4335124ef58a7816b7ef265ac676e248a1d4f0c79caa6": {
+      "text": "PT — Portuguese; English translation is not available yet",
+      "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "1aa3302999b8c854363f1f77d898906aa0fa7b1d0908eb75493d04db86e09598": {
+      "text": "All articles",
+      "engine": "manual-editorial-review",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     }

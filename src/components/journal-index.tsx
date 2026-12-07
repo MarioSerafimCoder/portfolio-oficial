@@ -172,6 +172,14 @@ export function JournalIndex({ posts, activeCategory }: {
         </aside>
       </div>
     </section>}
+    {publishedPosts.length > pageSize && <nav className="journal-complete-archive section-wrap" aria-label={locale === 'en' ? 'Complete article archive' : 'Arquivo completo de artigos'}>
+      <details>
+        <summary>{locale === 'en' ? 'All articles' : 'Todos os artigos'}</summary>
+        <ol>
+          {publishedPosts.map(post => <li key={post.slug}><a href={i18nHref(`/blog/${post.slug}`)}>{journalPostForLocale(post, locale).title}</a></li>)}
+        </ol>
+      </details>
+    </nav>}
     <section id="newsletter-signup" className="journal-newsletter-wrap section-wrap" aria-label={i18nText(copy.newsletterEyebrow)}>
       <Newsletter variant="blog" />
     </section>

@@ -414,11 +414,15 @@
   .journal-editorial-card>a:hover .journal-editorial-action>span{color:var(--hover);transform:translate(2px,-2px)}
 }
 .journal-newsletter-home{margin-top:0}
+.journal-complete-archive{padding-block:24px;border-top:1px solid var(--rule)}
+.journal-complete-archive summary{cursor:pointer;font-size:14px;min-height:44px;padding-block:12px}
+.journal-complete-archive ol{padding-left:24px;margin:12px 0}
+.journal-complete-archive a{display:inline-block;padding-block:8px;text-decoration:underline;text-underline-offset:4px}
 .journal-newsletter-home .journal-newsletter-copy{align-self:start}
 .journal-newsletter-home .journal-newsletter-description{max-width:54ch}
 .journal-newsletter-home h2{max-width:12ch}
 .journal-newsletter-blog{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:20px clamp(28px,5vw,70px);align-items:center;margin:0 auto clamp(34px,4vw,54px);padding:20px 0 26px;border-top:1px solid #333;border-bottom:1px solid #333;color:#F3F4F6}
-.journal-newsletter-blog .journal-newsletter-copy>.eyebrow{color:#E50914}
+.journal-newsletter-blog .journal-newsletter-copy>.eyebrow{color:#FF3944}
 .journal-newsletter-blog h2{max-width:none;margin:7px 0 6px;font-family:var(--font-serif),Georgia,serif;font-size:clamp(30px,3.2vw,42px);font-weight:400;line-height:.98;letter-spacing:-.025em}
 .journal-newsletter-blog .journal-newsletter-description{max-width:48ch;margin:0;color:#ADB5BD;font-size:12px;line-height:1.5}
 .journal-newsletter-blog .journal-newsletter-action>.newsletter-feedback{color:#ADB5BD}
@@ -812,7 +816,7 @@ body:has(.journal-masthead) .site-footer .footer-base{border-color:var(--rule)}
 .journal-related-meta>span:first-child{max-width:calc(100% - 25px)}
 .journal-related-arrow{flex:0 0 auto}
 .journal-newsletter.journal-newsletter-article:not(.journal-newsletter-blog){width:100%;max-width:none;margin:0;padding:clamp(42px,6vw,72px) max(var(--gutter),calc((100vw - 1200px)/2));border:0;background:#111;color:#F3F4F6}
-.journal-newsletter-article{--newsletter-accent:#E50914}
+.journal-newsletter-article{--newsletter-accent:#FF3944}
 .journal-newsletter-article .journal-newsletter-copy>.eyebrow{color:var(--newsletter-accent)}
 .journal-newsletter-article h2{max-width:12ch;color:#F3F4F6;font-family:var(--font-sans),Arial,sans-serif;font-size:clamp(38px,5vw,64px);font-weight:500;line-height:.95;letter-spacing:-.06em;text-transform:uppercase}
 .journal-newsletter-article .journal-newsletter-description,.journal-newsletter-article .journal-newsletter-promise,.journal-newsletter-article .newsletter-feedback{color:#ADB5BD}
