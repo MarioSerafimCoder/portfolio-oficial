@@ -1,0 +1,322 @@
+[
+  {
+    "path": "/",
+    "size": "desktop",
+    "status": 200,
+    "title": "Diretor de arte e designer gráfico em Fortaleza | Mário Serafim",
+    "h1": [
+      "Identidade é percepção."
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/",
+    "robots": "index, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/contato",
+    "size": "desktop",
+    "status": 200,
+    "title": "Contato para identidade visual e direção de arte — Mário Serafim",
+    "h1": [
+      "Tem uma ideia que não sai da cabeça?"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/contato",
+    "robots": "index, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/servicos/identidade-visual",
+    "size": "desktop",
+    "status": 200,
+    "title": "Identidade visual para empresas | Mário Serafim",
+    "h1": [
+      "Identidade visual para marcas em movimento"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/servicos/identidade-visual",
+    "robots": "noindex, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/servicos/design-editorial",
+    "size": "desktop",
+    "status": 200,
+    "title": "Design editorial, catálogos e apresentações | Mário Serafim",
+    "h1": [
+      "Design editorial para organizar o que importa"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/servicos/design-editorial",
+    "robots": "noindex, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/projetos/eduardo-noronha",
+    "size": "desktop",
+    "status": 200,
+    "title": "Eduardo Noronha — Branding · Identidade visual — Mário Serafim",
+    "h1": [
+      "Eduardo Noronha"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/projetos/eduardo-noronha",
+    "robots": "index, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/projetos/amanda-araujo",
+    "size": "desktop",
+    "status": 200,
+    "title": "Amanda Araújo — Branding · Identidade visual — Mário Serafim",
+    "h1": [
+      "Amanda Araújo"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/projetos/amanda-araujo",
+    "robots": "index, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/projetos/rooftop",
+    "size": "desktop",
+    "status": 200,
+    "title": "Rooftop Arquitetura — Identidade visual · Editorial — Mário Serafim",
+    "h1": [
+      "Rooftop Arquitetura"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/projetos/rooftop",
+    "robots": "index, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+    "size": "desktop",
+    "status": 200,
+    "title": "O novo logo da Caixa e a pressa de ter razão — Mário Serafim",
+    "h1": [
+      "O novo logo da Caixa e a pressa de ter razão"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+    "robots": "index, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/en",
+    "size": "desktop",
+    "status": 200,
+    "title": "Art director and graphic designer in Fortaleza | Mário Serafim",
+    "h1": [
+      "Identity is perception."
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/en",
+    "robots": "index, follow",
+    "lang": "en",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/en/contact",
+    "size": "desktop",
+    "status": 200,
+    "title": "Contact for visual identity and art direction. — Mário Serafim",
+    "h1": [
+      "Got an idea you can't stop thinking about?"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/en/contact",
+    "robots": "index, follow",
+    "lang": "en",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/",
+    "size": "mobile",
+    "status": 200,
+    "title": "Diretor de arte e designer gráfico em Fortaleza | Mário Serafim",
+    "h1": [
+      "Identidade é percepção."
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/",
+    "robots": "index, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/contato",
+    "size": "mobile",
+    "status": 200,
+    "title": "Contato para identidade visual e direção de arte — Mário Serafim",
+    "h1": [
+      "Tem uma ideia que não sai da cabeça?"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/contato",
+    "robots": "index, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/servicos/identidade-visual",
+    "size": "mobile",
+    "status": 200,
+    "title": "Identidade visual para empresas | Mário Serafim",
+    "h1": [
+      "Identidade visual para marcas em movimento"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/servicos/identidade-visual",
+    "robots": "noindex, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/servicos/design-editorial",
+    "size": "mobile",
+    "status": 200,
+    "title": "Design editorial, catálogos e apresentações | Mário Serafim",
+    "h1": [
+      "Design editorial para organizar o que importa"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/servicos/design-editorial",
+    "robots": "noindex, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/projetos/eduardo-noronha",
+    "size": "mobile",
+    "status": 200,
+    "title": "Eduardo Noronha — Branding · Identidade visual — Mário Serafim",
+    "h1": [
+      "Eduardo Noronha"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/projetos/eduardo-noronha",
+    "robots": "index, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/projetos/amanda-araujo",
+    "size": "mobile",
+    "status": 200,
+    "title": "Amanda Araújo — Branding · Identidade visual — Mário Serafim",
+    "h1": [
+      "Amanda Araújo"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/projetos/amanda-araujo",
+    "robots": "index, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/projetos/rooftop",
+    "size": "mobile",
+    "status": 200,
+    "title": "Rooftop Arquitetura — Identidade visual · Editorial — Mário Serafim",
+    "h1": [
+      "Rooftop Arquitetura"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/projetos/rooftop",
+    "robots": "index, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+    "size": "mobile",
+    "status": 200,
+    "title": "O novo logo da Caixa e a pressa de ter razão — Mário Serafim",
+    "h1": [
+      "O novo logo da Caixa e a pressa de ter razão"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+    "robots": "index, follow",
+    "lang": "pt-BR",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/en",
+    "size": "mobile",
+    "status": 200,
+    "title": "Art director and graphic designer in Fortaleza | Mário Serafim",
+    "h1": [
+      "Identity is perception."
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/en",
+    "robots": "index, follow",
+    "lang": "en",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  },
+  {
+    "path": "/en/contact",
+    "size": "mobile",
+    "status": 200,
+    "title": "Contact for visual identity and art direction. — Mário Serafim",
+    "h1": [
+      "Got an idea you can't stop thinking about?"
+    ],
+    "overflow": false,
+    "canonical": "https://marioserafim.com.br/en/contact",
+    "robots": "index, follow",
+    "lang": "en",
+    "brokenImages": [],
+    "errors": [],
+    "violations": []
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "transport": "intercepted; no emails or GA requests sent",
+  "checks": [
+    "service_view once",
+    "contact CTA context",
+    "form_start once",
+    "confirmed success once for repeated receipts",
+    "error without lead",
+    "blog_to_service once",
+    "no visitor fields in events or dataLayer"
+  ],
+  "events": [
+    {
+      "event": "service_view",
+      "service": "identidade-visual",
+      "page_path": "/servicos/identidade-visual"
+    },
+    {
+      "event": "contact_click",
+      "page_path": "/servicos/identidade-visual"
+    },
+    {
+      "event": "contact_form_view",
+      "form": "contact"
+    },
+    {
+      "event": "contact_step_1_complete",
+      "form": "contact"
+    },
+    {
+      "event": "contact_step_2_view",
+      "form": "contact"
+    },
+    {
+      "event": "contact_form_start"
+    },
+    {
+      "event": "form_start",
+      "form_id": "contact"
+    },
+    {
+      "event": "contact_form_submit",
+      "form_id": "contact"
+    },
+    {
+      "event": "contact_form_success",
+      "form": "contact"
+    },
+    {
+      "event": "generate_lead",
+      "form_id": "contact"
+    }
+  ],
+  "dataLayer": [
+    [
+      "js",
+      "2026-12-07T18:36:36.926Z"
+    ],
+    [
+      "config",
+      "G-6TFWKHN6CG",
+      {
+        "send_page_view": false,
+        "page_location": "http://127.0.0.1:3013/servicos/identidade-visual",
+        "page_referrer": "",
+        "allow_google_signals": false
+      }
+    ],
+    [
+      "event",
+      "service_view",
+      {
+        "service": "identidade-visual",
+        "page_path": "/servicos/identidade-visual"
+      }
+    ],
+    [
+      "event",
+      "page_view",
+      {
+        "page_path": "/servicos/identidade-visual",
+        "page_location": "http://127.0.0.1:3013/servicos/identidade-visual",
+        "page_referrer": "",
+        "page_title": "Identidade visual para empresas | Mário Serafim"
+      }
+    ],
+    [
+      "event",
+      "contact_click",
+      {
+        "page_path": "/servicos/identidade-visual"
+      }
+    ],
+    [
+      "event",
+      "page_view",
+      {
+        "page_path": "/contato",
+        "page_location": "http://127.0.0.1:3013/contato",
+        "page_referrer": "",
+        "page_title": ""
+      }
+    ],
+    [
+      "event",
+      "contact_form_start",
+      {}
+    ],
+    [
+      "event",
+      "form_start",
+      {
+        "form_id": "contact"
+      }
+    ],
+    [
+      "event",
+      "contact_form_submit",
+      {
+        "form_id": "contact"
+      }
+    ],
+    [
+      "event",
+      "generate_lead",
+      {
+        "form_id": "contact"
+      }
+    ]
+  ]
+}

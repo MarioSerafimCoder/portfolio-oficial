@@ -1,0 +1,511 @@
+{
+  "method": "Chrome CDP, 390x844, 4x CPU, 150ms RTT, 200000 B/s down, cold browser contexts, 6s after load, sequential runs; TBT is observed long-task blocking, not Lighthouse TBT; local lab, no CrUX",
+  "pages": {
+    "/": {
+      "before": {
+        "lcp": {
+          "median": 2036,
+          "min": 2012,
+          "max": 2268
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 921,
+          "min": 716,
+          "max": 1312
+        },
+        "transfer": {
+          "median": 620729,
+          "min": 620729,
+          "max": 620729
+        },
+        "js": {
+          "median": 380044,
+          "min": 380044,
+          "max": 380044
+        }
+      },
+      "after": {
+        "lcp": {
+          "median": 1932,
+          "min": 1928,
+          "max": 2112
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 895,
+          "min": 875,
+          "max": 1107
+        },
+        "transfer": {
+          "median": 622791,
+          "min": 622791,
+          "max": 622791
+        },
+        "js": {
+          "median": 380656,
+          "min": 380656,
+          "max": 380656
+        }
+      }
+    },
+    "/contato": {
+      "before": {
+        "lcp": {
+          "median": 2056,
+          "min": 2048,
+          "max": 2072
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 280,
+          "min": 185,
+          "max": 287
+        },
+        "transfer": {
+          "median": 367955,
+          "min": 367955,
+          "max": 367955
+        },
+        "js": {
+          "median": 189417,
+          "min": 189417,
+          "max": 189417
+        }
+      },
+      "after": {
+        "lcp": {
+          "median": 2084,
+          "min": 2068,
+          "max": 2120
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 250,
+          "min": 194,
+          "max": 330
+        },
+        "transfer": {
+          "median": 368293,
+          "min": 368293,
+          "max": 368293
+        },
+        "js": {
+          "median": 189744,
+          "min": 189744,
+          "max": 189744
+        }
+      }
+    },
+    "/projetos/eduardo-noronha": {
+      "before": {
+        "lcp": {
+          "median": 1956,
+          "min": 1832,
+          "max": 2176
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 424,
+          "min": 423,
+          "max": 732
+        },
+        "transfer": {
+          "median": 383721,
+          "min": 383721,
+          "max": 383721
+        },
+        "js": {
+          "median": 197345,
+          "min": 197345,
+          "max": 197345
+        }
+      },
+      "after": {
+        "lcp": {
+          "median": 1920,
+          "min": 1896,
+          "max": 2036
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 328,
+          "min": 291,
+          "max": 453
+        },
+        "transfer": {
+          "median": 385476,
+          "min": 385476,
+          "max": 385476
+        },
+        "js": {
+          "median": 197672,
+          "min": 197672,
+          "max": 197672
+        }
+      }
+    },
+    "/projetos/amanda-araujo": {
+      "before": {
+        "lcp": {
+          "median": 1932,
+          "min": 1868,
+          "max": 2108
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 333,
+          "min": 323,
+          "max": 455
+        },
+        "transfer": {
+          "median": 398647,
+          "min": 398647,
+          "max": 398647
+        },
+        "js": {
+          "median": 197345,
+          "min": 197345,
+          "max": 197345
+        }
+      },
+      "after": {
+        "lcp": {
+          "median": 1896,
+          "min": 1844,
+          "max": 1908
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 367,
+          "min": 324,
+          "max": 422
+        },
+        "transfer": {
+          "median": 400402,
+          "min": 400402,
+          "max": 400402
+        },
+        "js": {
+          "median": 197672,
+          "min": 197672,
+          "max": 197672
+        }
+      }
+    },
+    "/projetos/rooftop": {
+      "before": {
+        "lcp": {
+          "median": 2076,
+          "min": 2048,
+          "max": 2112
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 362,
+          "min": 336,
+          "max": 494
+        },
+        "transfer": {
+          "median": 406387,
+          "min": 406387,
+          "max": 406387
+        },
+        "js": {
+          "median": 197345,
+          "min": 197345,
+          "max": 197345
+        }
+      },
+      "after": {
+        "lcp": {
+          "median": 1868,
+          "min": 1832,
+          "max": 2072
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 415,
+          "min": 393,
+          "max": 429
+        },
+        "transfer": {
+          "median": 408142,
+          "min": 408142,
+          "max": 408142
+        },
+        "js": {
+          "median": 197672,
+          "min": 197672,
+          "max": 197672
+        }
+      }
+    },
+    "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao": {
+      "before": {
+        "lcp": {
+          "median": 2196,
+          "min": 2140,
+          "max": 2316
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 799,
+          "min": 526,
+          "max": 825
+        },
+        "transfer": {
+          "median": 484798,
+          "min": 484798,
+          "max": 484798
+        },
+        "js": {
+          "median": 202246,
+          "min": 202246,
+          "max": 202246
+        }
+      },
+      "after": {
+        "lcp": {
+          "median": 2132,
+          "min": 2092,
+          "max": 2236
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 501,
+          "min": 478,
+          "max": 673
+        },
+        "transfer": {
+          "median": 485357,
+          "min": 485357,
+          "max": 485357
+        },
+        "js": {
+          "median": 202787,
+          "min": 202787,
+          "max": 202787
+        }
+      }
+    },
+    "/en": {
+      "before": {
+        "lcp": {
+          "median": 1924,
+          "min": 1900,
+          "max": 2068
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 1377,
+          "min": 1184,
+          "max": 1472
+        },
+        "transfer": {
+          "median": 666629,
+          "min": 666629,
+          "max": 666629
+        },
+        "js": {
+          "median": 405484,
+          "min": 405484,
+          "max": 405484
+        }
+      },
+      "after": {
+        "lcp": {
+          "median": 2076,
+          "min": 1756,
+          "max": 2380
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 876,
+          "min": 817,
+          "max": 1357
+        },
+        "transfer": {
+          "median": 668718,
+          "min": 668718,
+          "max": 668718
+        },
+        "js": {
+          "median": 406116,
+          "min": 406116,
+          "max": 406116
+        }
+      }
+    },
+    "/en/contact": {
+      "before": {
+        "lcp": {
+          "median": 1824,
+          "min": 1788,
+          "max": 1840
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 319,
+          "min": 276,
+          "max": 476
+        },
+        "transfer": {
+          "median": 472851,
+          "min": 472851,
+          "max": 472851
+        },
+        "js": {
+          "median": 270796,
+          "min": 270796,
+          "max": 270796
+        }
+      },
+      "after": {
+        "lcp": {
+          "median": 1728,
+          "min": 1712,
+          "max": 1744
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 274,
+          "min": 209,
+          "max": 301
+        },
+        "transfer": {
+          "median": 474940,
+          "min": 474940,
+          "max": 474940
+        },
+        "js": {
+          "median": 271428,
+          "min": 271428,
+          "max": 271428
+        }
+      }
+    },
+    "/servicos/identidade-visual": {
+      "after": {
+        "lcp": {
+          "median": 2128,
+          "min": 2076,
+          "max": 2148
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 350,
+          "min": 348,
+          "max": 442
+        },
+        "transfer": {
+          "median": 443351,
+          "min": 443351,
+          "max": 443351
+        },
+        "js": {
+          "median": 246962,
+          "min": 246962,
+          "max": 246962
+        }
+      }
+    },
+    "/servicos/design-editorial": {
+      "after": {
+        "lcp": {
+          "median": 2152,
+          "min": 2036,
+          "max": 2168
+        },
+        "cls": {
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tbt": {
+          "median": 389,
+          "min": 383,
+          "max": 390
+        },
+        "transfer": {
+          "median": 442947,
+          "min": 442947,
+          "max": 442947
+        },
+        "js": {
+          "median": 246962,
+          "min": 246962,
+          "max": 246962
+        }
+      }
+    }
+  }
+}

@@ -820,7 +820,7 @@ body:has(.journal-masthead) .site-footer .footer-base{border-color:var(--rule)}
 .journal-newsletter-article{--newsletter-accent:#FF3944}
 .journal-newsletter-article .journal-newsletter-copy>.eyebrow{color:var(--newsletter-accent)}
 .journal-newsletter-article h2{max-width:12ch;color:#F3F4F6;font-family:var(--font-sans),Arial,sans-serif;font-size:clamp(38px,5vw,64px);font-weight:500;line-height:.95;letter-spacing:-.06em;text-transform:uppercase}
-.journal-newsletter-article .journal-newsletter-description,.journal-newsletter-article .journal-newsletter-promise,.journal-newsletter-article .newsletter-feedback{color:#ADB5BD}
+.journal-newsletter-article .journal-newsletter-description,.journal-newsletter-article .journal-newsletter-promise,.journal-newsletter-article .newsletter-feedback,.journal-newsletter-article .journal-newsletter-action>.newsletter-feedback{color:#ADB5BD}
 .journal-newsletter-article .journal-newsletter-email input{border-color:#7B828B;color:#F3F4F6}
 .journal-newsletter-article .journal-newsletter-email input::placeholder{color:#ADB5BD}
 .journal-newsletter-article .newsletter-consent a{color:#F3F4F6}

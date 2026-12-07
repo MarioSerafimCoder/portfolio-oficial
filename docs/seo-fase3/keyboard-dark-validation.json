@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "identidade-visual",
+    "theme": "dark",
+    "axeViolations": 0,
+    "faqKeyboard": true,
+    "menuEscapeAndFocus": true
+  },
+  {
+    "slug": "design-editorial",
+    "theme": "dark",
+    "axeViolations": 0,
+    "faqKeyboard": true,
+    "menuEscapeAndFocus": true
+  }
+]

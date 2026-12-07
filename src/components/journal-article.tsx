@@ -97,6 +97,7 @@ export function JournalArticle({ post, latestPosts, canonicalUrl, authorPhoto }:
       </a>;
             }))}</div>
     </section> : null)}
+    {locale === 'pt' && post.slug === 'o-novo-logo-da-caixa-e-a-pressa-de-ter-razao' && <aside className="section-wrap" aria-label="Do texto ao projeto"><p>Para ver como conceito e contexto orientam um sistema, conheça a <a className="text-link" href="/projetos/eduardo-noronha">identidade de Eduardo Noronha ↗</a> ou entenda o escopo de <a className="text-link" href="/servicos/identidade-visual">um projeto de identidade visual ↗</a>.</p></aside>}
     <Newsletter variant="article"/>
   </main>;
 }

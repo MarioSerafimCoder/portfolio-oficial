@@ -1,0 +1,18 @@
+{
+  "commercial_pages": 2,
+  "approved": true,
+  "checks": [
+    "exact titles",
+    "one H1",
+    "canonical",
+    "robots follows approval",
+    "sitemap follows approval",
+    "no incomplete hreflang",
+    "initial HTML links",
+    "Person/WebPage/Service/BreadcrumbList",
+    "concept labels",
+    "P2 absent",
+    "English home preserved"
+  ],
+  "failures": []
+}

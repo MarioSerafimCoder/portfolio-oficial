@@ -3,7 +3,9 @@ import path from 'node:path';
 import ts from 'typescript';
 import {fileURLToPath} from 'node:url';
 
-const excluded=new Set(['journal-generated.json','journal.ts','journal-demo-en.ts','journal-i18n.ts','media-dimensions.json']);
+// Commercial service copy is Portuguese-only until its English review is
+// complete. It must not invalidate the existing bilingual site catalogue.
+const excluded=new Set(['commercial-services.ts','service.tsx','journal-generated.json','journal.ts','journal-demo-en.ts','journal-i18n.ts','media-dimensions.json']);
 const technicalAttributes=new Set(['className','id','key','href','src','action','type','name','role','htmlFor','viewBox','d','style','sizes','data-motion','aria-controls','aria-labelledby','aria-describedby','aria-live','autoComplete','method','rel','target','loading','fill','stroke','fontFamily']);
 const publicAttributes=new Set(['alt','title','placeholder','aria-label','caption','label','context']);
 export function extractSiteStrings(root=process.cwd()){

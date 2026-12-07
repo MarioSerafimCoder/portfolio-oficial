@@ -75,7 +75,7 @@ button.filled:disabled{background:var(--surface);border-color:var(--control);col
 .progress-track>span{background:var(--accent)}
 .project-options{padding:0;border:0;margin:0 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:10px;min-width:0}
 .contact-form .project-option{margin:0;position:relative;cursor:pointer}
-.project-option:last-child{grid-column:1/-1}
+.project-option:last-child:nth-child(odd){grid-column:1/-1}
 .project-option input{position:absolute;width:1px;height:1px;opacity:0;margin:0}
 .project-option>span{display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:64px;padding:16px;border:1px solid var(--control);border-radius:8px;font-size:13px;line-height:1.4;transition:background .2s,border-color .2s}
 .project-option input:checked+span{background:var(--ink);color:var(--paper);border-color:var(--ink)}

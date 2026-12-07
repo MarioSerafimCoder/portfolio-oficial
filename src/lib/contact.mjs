@@ -1,17 +1,18 @@
-export function briefingText({name,email,type,description,budget='',whatsapp='',industry=''},locale='pt') {
-  if(locale==='en')return `Hi, Mário!\n\nMy name is ${name}.\nReply email: ${email}\nProject type: ${englishProjectType(type)}\nIndustry: ${industry || 'Not provided'}\nEstimated investment: ${budget || 'Not provided'}\nWhatsApp: ${whatsapp || 'Not provided'}\n\n${description || "I'd rather discuss the details."}\n\nSent from Mário Serafim's portfolio.`;
-  return `Olá, Mário!\n\nMeu nome é ${name}.\nE-mail de retorno: ${email}\nTipo de projeto: ${type}\nÁrea de atuação: ${industry || 'Não informada'}\nInvestimento previsto: ${budget || 'Não informado'}\nWhatsApp: ${whatsapp || 'Não informado'}\n\n${description || 'Prefiro conversar sobre os detalhes.'}\n\nEnviado a partir do portfólio Mário Serafim.`;
+export function briefingText({name,email,type,description,budget='',whatsapp='',industry='',deadline=''},locale='pt') {
+  if(locale==='en')return `Hi, Mário!\n\nMy name is ${name}.\nReply email: ${email}\nProject type: ${englishProjectType(type)}\nIndustry: ${industry || 'Not provided'}\nEstimated investment: ${budget || 'Not provided'}\nPreferred deadline: ${deadline || 'To be agreed'}\nWhatsApp: ${whatsapp || 'Not provided'}\n\n${description || "I'd rather discuss the details."}\n\nSent from Mário Serafim's portfolio.`;
+  return `Olá, Mário!\n\nMeu nome é ${name}.\nE-mail de retorno: ${email}\nTipo de projeto: ${type}\nÁrea de atuação: ${industry || 'Não informada'}\nInvestimento previsto: ${budget || 'Não informado'}\nPrazo pretendido: ${deadline || 'A combinar'}\nWhatsApp: ${whatsapp || 'Não informado'}\n\n${description || 'Prefiro conversar sobre os detalhes.'}\n\nEnviado a partir do portfólio Mário Serafim.`;
 }
 // Preserve the contract of the deployed Apps Script, including its type allowlist
 // and minimum description length. Optional fields travel in the email body.
 export function deliveryPayload(data, origin, submittedAt = new Date().toISOString()) {
-  const types = {'Site ou experiência digital':'Experiência digital','Ainda não tenho certeza':'Quero entender as possibilidades'};
+  const types = {'Site ou experiência digital':'Experiência digital','Ainda não tenho certeza':'Quero entender as possibilidades','Design editorial, catálogo ou apresentação':'Quero entender as possibilidades'};
+  const context = [`Solicitação: ${data.type}`, `Área de atuação: ${(data.industry || 'Não informada').slice(0,100)}`, `Investimento previsto: ${(data.budget || 'Não informado').slice(0,80)}`, `Prazo pretendido: ${(data.deadline || 'A combinar').slice(0,80)}`, `WhatsApp: ${(data.whatsapp || 'Não informado').slice(0,25)}`, ''].join('\n');
+  const provenance = ['' , `Data do contato: ${submittedAt}`, `Origem: ${origin}`].join('\n');
+  const description = (data.description.trim() || 'Prefiro conversar sobre os detalhes.').slice(0, Math.max(0, 1198 - context.length - provenance.length));
   return {whatsapp:(data.whatsapp || '').slice(0,25), industry:(data.industry || '').slice(0,100), budget:(data.budget || '').slice(0,100), summary:(data.description || 'Prefiro conversar sobre os detalhes.').trim().slice(0,750), name:data.name.trim(), email:data.email.trim(), type:types[data.type] || data.type,
-    description:[`Solicitação: ${data.type}`, `Área de atuação: ${data.industry || 'Não informada'}`, `Investimento previsto: ${data.budget || 'Não informado'}`,
-      `WhatsApp: ${data.whatsapp || 'Não informado'}`, '', data.description.trim() || 'Prefiro conversar sobre os detalhes.',
-      '', `Data do contato: ${submittedAt}`, `Origem: ${origin}`].join('\n')};
+    description: [context, description, provenance].join('\n')};
 }
-const englishProjectType=type=>({'Identidade visual':'Visual identity','Branding':'Branding','Direção de arte':'Art direction','Site ou experiência digital':'Website or digital experience','Ainda não tenho certeza':"I'm not sure yet"}[type]||type);
+const englishProjectType=type=>({'Design editorial, catálogo ou apresentação':'Editorial design, catalogue or presentation','Identidade visual':'Visual identity','Branding':'Branding','Direção de arte':'Art direction','Site ou experiência digital':'Website or digital experience','Ainda não tenho certeza':"I'm not sure yet"}[type]||type);
 export function mailtoDraft(data, recipient,locale='pt') {
   return `mailto:${recipient}?subject=${encodeURIComponent(locale==='en'?`New project — ${englishProjectType(data.type)}`:`Novo projeto — ${data.type}`)}&body=${encodeURIComponent(briefingText(data,locale))}`;
 }

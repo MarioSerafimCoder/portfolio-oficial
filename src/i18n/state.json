@@ -5,8 +5,8 @@
       "id": "site",
       "sourceLanguage": "pt-BR",
       "targetLanguage": "en",
-      "sourceHash": "aaf627a41c55aa9feb0d7dab2f32c33c9b321ea738d7d1ff775891f17abffa2c",
-      "version": 6,
+      "sourceHash": "0dc13ecf29597f695bdc07322dc9182954b0d2bfb9a7a25eb6d55646f63e2366",
+      "version": 7,
       "renderVersion": 2,
       "translatedAt": "2026-11-03T23:51:54.045Z",
       "status": "translated",
@@ -637,7 +637,23 @@
         "Mário Serafim | Direção de arte e design em Fortaleza": "Mário Serafim | Art direction and design in Fortaleza",
         "Mário Serafim: direção de arte, design gráfico, identidade visual e branding em Fortaleza, com projetos para marcas no Brasil. Conheça o portfólio.": "Mário Serafim: art direction, graphic design, visual identity and branding in Fortaleza, with projects for brands in Brazil. Explore the portfolio.",
         "Serviços de design": "Design services",
-        "Sou Mário Serafim, diretor de arte e designer gráfico em Fortaleza. Trabalho com identidade visual, branding, campanhas e experiências digitais para marcas no Brasil. Gosto de marcas que têm algo a dizer e de encontrar uma forma de fazer isso sem parecer todo mundo.": "I’m Mário Serafim, an art director and graphic designer in Fortaleza. I work on visual identity, branding, campaigns and digital experiences for brands in Brazil. I like brands that have something to say and finding a way to express it without looking like everyone else."
+        "Sou Mário Serafim, diretor de arte e designer gráfico em Fortaleza. Trabalho com identidade visual, branding, campanhas e experiências digitais para marcas no Brasil. Gosto de marcas que têm algo a dizer e de encontrar uma forma de fazer isso sem parecer todo mundo.": "I’m Mário Serafim, an art director and graphic designer in Fortaleza. I work on visual identity, branding, campaigns and digital experiences for brands in Brazil. I like brands that have something to say and finding a way to express it without looking like everyone else.",
+        "Conheça os serviços": "Explore the services",
+        "Design editorial, catálogo ou apresentação": "Editorial design, catalogue or presentation",
+        "Design editorial, catálogos e apresentações ↗": "Editorial design, catalogues and presentations ↗",
+        "Diretor de arte e designer gráfico em Fortaleza | Mário Serafim": "Art director and graphic designer in Fortaleza | Mário Serafim",
+        "Direção de arte, identidade visual e design editorial em Fortaleza para marcas no Brasil. Veja projetos e conte o contexto da sua marca.": "Art direction, visual identity and editorial design in Fortaleza for brands across Brazil. Explore the work and tell me about your brand.",
+        "Do projeto ao seu contexto": "From the project to your context",
+        "Do texto ao projeto": "From the article to the project",
+        "Identidade visual e branding ↗": "Visual identity and branding ↗",
+        "Orçamento aproximado": "Approximate budget",
+        "Para ver como conceito e contexto orientam um sistema, conheça a": "To see how concept and context shape a system, explore the",
+        "Prazo pretendido": "Preferred deadline",
+        "Serviços relacionados": "Related services",
+        "Sou Mário Serafim, diretor de arte e designer gráfico em Fortaleza. Trabalho com identidade visual, branding e design editorial, com atendimento seletivo a marcas e empresas no Brasil. Gosto de marcas que têm algo a dizer e de encontrar uma forma de fazer isso sem parecer todo mundo.": "I’m Mário Serafim, an art director and graphic designer in Fortaleza. I work on visual identity, branding and editorial design, taking on selected projects for brands and businesses across Brazil. I like brands that have something to say and finding a way to express it without looking like everyone else.",
+        "identidade de Eduardo Noronha ↗": "Eduardo Noronha identity ↗",
+        "ou entenda o escopo de": "or learn about the scope of",
+        "um projeto de identidade visual ↗": "a visual identity project ↗"
       }
     },
     "post:design-nao-e-so-o-que-voce-ve": {
@@ -4264,67 +4280,67 @@
     },
     "f34a37792a0e0ec55c4d6d81a6ddd236b223e2f7fdfce95364b18aa7fcf4a994": {
       "text": "All articles",
-      "engine": "manual-editorial-review",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     },
     "4caae9cc45a6341482802309f7c445a266a5050e48496430e352b4f6dc636e93": {
       "text": "Complete article archive",
-      "engine": "manual-editorial-review",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     },
     "145c46cc6280d6b086dd3f8e7b21a7d3e7b0ba71093737a6beb3850b169629cf": {
       "text": "Complete article archive",
-      "engine": "manual-editorial-review",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     },
     "f4cbdaf99e4ddb5dea02983efd192bf67cec4692f74f84c7614f5a1db9d4d3ed": {
       "text": "PT EN — Read this page in Portuguese",
-      "engine": "manual-editorial-review",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     },
     "f08dff11126419f3d90cb9bf58bf951c9db291f1db619c3d2a6f6122e0a847a6": {
       "text": "PT EN — Read this page in English",
-      "engine": "manual-editorial-review",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     },
     "4fb5d7a76dda5913b1a4335124ef58a7816b7ef265ac676e248a1d4f0c79caa6": {
       "text": "PT — Portuguese; English translation is not available yet",
-      "engine": "manual-editorial-review",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     },
     "1aa3302999b8c854363f1f77d898906aa0fa7b1d0908eb75493d04db86e09598": {
       "text": "All articles",
-      "engine": "manual-editorial-review",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     },
     "e8e499f31218a2ffc455598decea750d7e64ff2aca9def36b9b0ce33bef08a0a": {
       "text": "Brazil",
-      "engine": "manual-editorial-review",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     },
     "177e98ec3bdff8205ad6250f1dec9fb4d0efa1f6473295cba90ad9366291e770": {
       "text": "Ceará",
-      "engine": "manual-editorial-review",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     },
     "cf6d79f7260a542d3cd80f5421c3adc3e0149705ee5495d6de31684ad927627a": {
       "text": "Fortaleza",
-      "engine": "manual-editorial-review",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     },
     "7e04bc14305d254eda666d3ab2088c1f13d8aaea61c8432164d9f8fefb136888": {
       "text": "Graphic design",
-      "engine": "manual-editorial-review",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     },
@@ -4336,7 +4352,7 @@
     },
     "9e10829d8bc9a0892fc9741718053edf507ba691cf4eae294f414187f763fc23": {
       "text": "Art direction, visual identity and branding",
-      "engine": "manual-editorial-review",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     },
@@ -4354,13 +4370,499 @@
     },
     "9a7c0b6482e97c6b94eadecb3036f4e9f26f04224ba823c92e03ab9177dfaf42": {
       "text": "Design services",
-      "engine": "manual-editorial-review",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     },
     "111ef352e178daf302bebd6dc909c8e260b5b07e276686336ab00b50e4f49d99": {
       "text": "I’m Mário Serafim, an art director and graphic designer in Fortaleza. I work on visual identity, branding, campaigns and digital experiences for brands in Brazil. I like brands that have something to say and finding a way to express it without looking like everyone else.",
       "engine": "manual-editorial-review",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "96dd55a13f2e418fc0fa00fca5eec8f4c037330740d4d703519b1ccfe9225cd3": {
+      "text": "The conversation hasn’t.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "495ce124ce3643ce94f6d2104b0cd627f35624e70d1b603acbc8cf5570d99c31": {
+      "text": "Open at your own risk.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "1c262658b2a8fe318ca484f81b14ee69027050955f4133f97e7c19532ae73ae0": {
+      "text": "Open the fortune cookie",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "c75da7e93000a117f172af1d7a22d6092edcde72bccd593a35a3a5fa4c4ea23d": {
+      "text": "Agencies, education and sport",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "9956a16c9654721e43a48870215076f0c349737493c5f2df70ccb685f81e41bb": {
+      "text": "I’m glad it wasn’t.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "048649e138e79ff8a96e4bb674ff23af16b3b29568ae10d6defe464ee82e4085": {
+      "text": "Before I open Photoshop, I want to know who the brand is speaking to, what needs to change and where the work will be used. Those answers help me decide where to start.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "210a67dc9a897af5045e7b7524bb125f4d9730dfae66d4e96b22b4b3414da3d9": {
+      "text": "When you comment, I record the name or nickname you enter, your text, the article and the submission time. A person reviews each comment before publishing the name, text and approval date. The system does not ask for your email.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "c6d2124511fdeecd0388279c66bd9d002a01fd22acda9094a4c3722dc592ef36": {
+      "text": "FORTUNE COOKIE OF DISCORD",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "7f162bf67530272a4e5ac74e78e705811295c5e92bd37d7e93513988531614bc": {
+      "text": "Fortune Cookie of Discord and newsletter",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "82b285c162d5172acd5be0c78298a790b6fa4630d265c1ba7d27606835cc2720": {
+      "text": "Blog comments",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "37ef39d200e7f589ca321d391f239c968e287146b8b7a3266c70d1b4982cf346": {
+      "text": "Every project raises",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "f47cb1e7e4fad5b9d411dc498f277bf58c45f7224886b4432afb17e5714a28aa": {
+      "text": "Click to put the discord away.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "9fd4d76cef791dfd53ab380ed9cd544d76b2c24f8f58deca0b0f32f754a21cdc": {
+      "text": "Cloudflare Turnstile helps prevent spam. The blog uses a temporary code derived from the connection address to limit submissions. The comments database does not store the raw IP address. Rejected comments and spam are removed in routine maintenance, by default after 30 days. To request removal, email",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "502d17a4ed667c9d9e6dd30b78a378ece2f624d6613979384a4999a0ab2b7a04": {
+      "text": "Comments",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "91f94b1679345629fb559b28d90d8d66ad49585e68aedc146dd71d05326fd356": {
+      "text": "Blog comments",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "76eba9998c9ee40e104a788b4259111674eb8e6f2dff95541f8d184ec1326290": {
+      "text": "Comments",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "385443657a179db752fcc33ce7bb82136c89ad8599ba3e4a95485693cdf03330": {
+      "text": "Explore my projects",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "a255a9a84b8346926e1747bff4eed8c01f11a9a176196e1411190c7facc9ca9e": {
+      "text": "Explore the services",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "97ec4d7e21123a21e3672829b25fee2cc773fa75831e2b78816d24a1f09b899c": {
+      "text": "Conversation rules",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "6872667f6463ac56d76a75226a8d88abd67dabe0e5e96afde30c40ed2aec5aa2": {
+      "text": "Could not load the security check.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "b37c4b775b6a958d35168dd3df816e26ec686a21eb49622481e675ef8d3c3e0d": {
+      "text": "From stone to screen",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "e62df1fcb448275db5dff44554609ad7afee39d93d2ae4cdeda66748cbff2b30": {
+      "text": "Editorial design, catalogue or presentation",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "a7871cb7260875c667cdf150b7418861ceeb156ae87180ad61deb10bd719fea5": {
+      "text": "Editorial design, catalogues and presentations ↗",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "ecacf8a8f5b1659e528288750b32a4bc227b66d7088179f83014c2791e08deaf": {
+      "text": "Art director and graphic designer in Fortaleza | Mário Serafim",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "a2a80ada18bff1d18446e539d3ee9148feb2abd9321cafb2c90a6673d3fdb574": {
+      "text": "Art direction, visual identity and editorial design in Fortaleza for brands across Brazil. Explore the work and tell me about your brand.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "5d8e26de9b822210c78a5bd3434d13c4005923aa6eaf2182ab1a9a7b595b5315": {
+      "text": "Disagreement, thoughtful criticism, corrections and suggestions are welcome. Comments are reviewed by a person. Threats, harassment, personal abuse, discrimination, sharing private information, spam, abusive advertising and malicious links are prohibited.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "84fdf107c837040301cbb8bcbee02d15963b613c608e2f45fa90ee2de07d99c3": {
+      "text": "Disagreement, thoughtful criticism, corrections and suggestions are welcome. Comments are reviewed by a person. Threats, harassment, personal abuse, discrimination, sharing private information, spam, abusive advertising and malicious links are prohibited.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "730844b6e35427eeaeda2cf37ec8106d1796ac152879a4bb7f05cffd0782266a": {
+      "text": "From the project to your context",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "bc43b34a7c5d6b650df21f7da03bd3a3429a5926b007b694396b0d086846b673": {
+      "text": "From the article to the project",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "78873cb6348ad025da8da9a84027ab3d0386494e2a93fb584bae626a61aa30b9": {
+      "text": "I chose a serif wordmark to sit alongside the precise lines of the architecture. In the editorial presentation, I gave the images room and used typography to guide the reader.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "a431093df16779db0dfa724a82b2c0dc658567965182f0b57ae504743c3bd20d": {
+      "text": "I write about design, art and the profession. I often come back to one question: how does the way we create change when the tools change?",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "0d0d2c969c3d4d6746e852759a346dee076ca0196213a22c6127c0c805edb1ec": {
+      "text": "Studies in user experience, interfaces and programming",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "256356d33f89ec2384ac9ae8a791ff177a38ab51dc6187eaed00f1e64dd45e5f": {
+      "text": "Experiment",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "4919a4f54554009d6ba850e0b6ab0d884a19c6ee53be2c17258a185644091f9f": {
+      "text": "Close the fortune cookie",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "686c0eb65efa3c5cc4e8260a6cf54925ab546199ab902e79b0362a33cb34c488": {
+      "text": "Fortaleza, Brazil",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "6b28444e99146b97a2a153ca14779d83924f12f0c2f19e5979afbf2e3a692f94": {
+      "text": "I learned along the way.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "2906d6d5c83ae1cd5bb7661a677d86c018ae7e9f07f639bdfb3f070fbb24fb41": {
+      "text": "I like seeing what happens to an idea once it leaves the presentation and someone has to use it. That’s what led me to study user experience and web development alongside my background in marketing and art direction.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "18bc77624171bc8ea1d0ff1112f59c99201a49c261b93f7a9d789dc11e6a7281": {
+      "text": "Undergraduate degree from Wyden/Fanor",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "810c792b16924f3117ba6da6aa0dd5755fab853933e9bd505f1e3a5f43a4186e": {
+      "text": "Ideas, reflections and questions about design and creativity, delivered to your inbox.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "a7f29fb64422ebf0ae2ce4d4a81f5bbe4b4d56d84558f7f1b9548bf1df1c45bc": {
+      "text": "Visual identity and branding ↗",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "3cefb597296e4e4db52978042266192165e82576266ac1bdf1c1d4e960b78110": {
+      "text": "LinkedIn",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "eaa30a2efabff0838ccd3eddadac90efb8769ef76031d942dd8a3fcce42577ac": {
+      "text": "My studies started in marketing. I also worked in a print shop, where people often talked about design as if it were just pressing a few buttons in Photoshop. I grew interested in the part that description left out: figuring out what needed to be communicated and making choices from there.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "29f55e8126d751d8d5d9f8b8b4833e64c4535cb8b942077240ef440de97202b8": {
+      "text": "NEWSLETTER · ANOTHER CUP OF COFFEE",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "27d3caf9834072eb1c1ffe1732d2e21700d6c05cf9694821dbc7e935c9c7fca8": {
+      "text": "Name or nickname",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "4d2aa7716efa09a0242e83cc2841c9a36f3e7f72bdb322b3d697aad18d530b2a": {
+      "text": "Name or nickname",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "19d50b74f166e4f47db0a01112ed703a9eb055538aacb968b9a794684b6ca62e": {
+      "text": "In the case studies, I show how the answers took shape, from the first visual decision to how each piece is used.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "1b926ac8c03756effcccf95a3a7a63c496acf874f14f2a1fb05947431d8147e8": {
+      "text": "Could not load the security check.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "461d7d01350f0e4895d00c3257806bcc6a37bd3af848f29d071dc48328a57f1b": {
+      "text": "It wasn’t a straight line.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "eb556af0b00ef3df2fb37ea1af1569a802f400281e90ff195b4caf573c3acd11": {
+      "text": "Cloudflare Turnstile helps prevent spam. The blog uses a temporary code derived from the connection address to limit submissions. The comments database does not store the raw IP address. Rejected comments and spam are removed in routine maintenance, by default after 30 days. To request removal, email",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "de5bd901e62b8c99d6cc1e75d2838a72d499e918465805db6373b0d79ea48871": {
+      "text": "The coffee’s gone cold.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "56b0eb61ee90e429ff988cd866f0f87e2a0a89987748c2a816ccc540c4d398ce": {
+      "text": "Starting in marketing",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "1dca25d2951c42acd0cdf568961b74cbb762e299422affaf6c7af556ae0eb58a": {
+      "text": "What I’m curious about",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "fe25275d1c6ea7c963fef0b6b2ea2d3b5c30255913c05675b07d9645aeb2d302": {
+      "text": "The work behind",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "48c7628287d1f6608ea0606a0c87a6dd79477717ea8b40cdafc6008635019935": {
+      "text": "Approximate budget",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "7ddc4782fd4e889d68966c14d92154b8e36786d37e113579eac9d5dd214df590": {
+      "text": "To see how concept and context shape a system, explore the",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "bade01295b59b53d4f657e7071c389907df2118654e0f37cb55c8ec3c483e0e0": {
+      "text": "I worked in agencies, education and sport. In agencies, I saw demand for content grow as the time to explore ideas shrank. Working across different fields made me pay closer attention to the people a piece reaches and the context in which they see it.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "962bb05c22c276c9e22d188d39dec3c715c0ec029e693ffe818beb735ef4babe": {
+      "text": "An editorial piece for Granistone’s Amazonita.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "0e4b3b3fa41338d5d09c4138d9ee9a99a8b6146b0379a875f12a01f9582f3115": {
+      "text": "Preferred deadline",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "6109ef60350a11f77f1c4952cbd10a7977417196a0fd911e282cf1b14f0e2ce8": {
+      "text": "Postgraduate studies at Anhanguera",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "0784186c27001f78a3f8b8e015eca2973494621fdf1daf0ab11903f8f02ba991": {
+      "text": "I’d like another cup",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "6d65e56db38baf6ffc80f1e75e1056a00189b0238d744ae748c47d526d974d09": {
+      "text": "Conversation rules",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "b4e16c90ebde539f4e6cb98191959ee0995da63aeab091448d8f1f6243a7c49b": {
+      "text": "Revise",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "44e3328ecfe972f544882d416c4b6962ceca965211009024f44ff9868aed781d": {
+      "text": "Related services",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "379604d2eb1d19729a81d4525b461690f17309ff316dd0b060da4d8abe5d7365": {
+      "text": "I’m Mário Serafim, an art director and graphic designer in Fortaleza. I work on visual identity, branding and editorial design, taking on selected projects for brands and businesses across Brazil. I like brands that have something to say and finding a way to express it without looking like everyone else.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "72f6c6c70f5166be3b509f0d174f7c0a05313645ac0b404118c62d54c7de1c9e": {
+      "text": "I’m an art director and designer. I started in marketing, worked in agencies, education and sport, and found my way into the world of natural stone. I like how each project makes me see something I thought I knew in a different light.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "9079e31124a8679fb9dbf87aa33609f89ada3752ad310ab9486ace3ce8059571": {
+      "text": "I think out loud, too.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "895a13d3be0aa981627f85482aa54304db65ad110e58e671643fd2d0a13eff70": {
+      "text": "Telegram",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "04d15bdeb9b21e6c22f4019b24f726a0c5a81cc3243d5ef0dfdbcefebf87851b": {
+      "text": "I try different approaches in the piece or on the screen where the idea will live. Putting them side by side helps me see what holds up once the copy, images and limits of the format come into play.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "506390c2cd0875bcbad6b923296431b952a5e5b7139ca7688f34a9af961d222d": {
+      "text": "Working with natural stone meant working with a material that already had colour, texture and presence. My job in art direction was to decide how much room to give it. Studying UX, UI and web development helped me bring questions like that to the screen, where the presentation also has to work as an interface.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "4578c65bd84b753582f2d2457e7882582543733d0f25d0c7e4f2ae514ed87cfc": {
+      "text": "UX, UI and web development",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "fdc18a08cdb19377699bf5388c1534f6adea76244d1fcad164412fc0a7a9bb40": {
+      "text": "I used balanced curves in the symbol and a palette of muted tones to convey care. A modular pattern let me carry that visual language across very different applications.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "9d964faacff08133cd50c5c5fd31e8f1a6e85748d960b73b7ef817532e77c55a": {
+      "text": "I used a neutral palette to give the stone’s blue-green colour room to stand out. For the motion design, I chose subtle transitions that draw attention to the texture.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "813f7a5b1b84cccf4d117150fb799a3c7d2e1ccabfb111378f0d9e794d3be04d": {
+      "text": "Website",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "bdc3e80ace21944cae1dc1a2e427db01aeb11ec888fd559d3a3e2a07dbd5abf6": {
+      "text": "When you comment, I record the name or nickname you enter, your text, the article and the submission time. A person reviews each comment before publishing the name, text and approval date. The system does not ask for your email.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "983a6f40555a6ef4395d7395d7b4253ba9ef171ee9c92c145782d5ba46cdae2c": {
+      "text": "A hand-drawn coffee cup, books and pencil",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "1a2a97b645c53d95cd26b181de2366bce5ad3d598eeb0956a82926b1106804bc": {
+      "text": "the work.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "7e83363e7a8f75a13c0f60732f584da602b13d849fb58043183800fad90120cd": {
+      "text": "Eduardo Noronha identity ↗",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "54895c011a434dbfc10511c9ffb76c42bea341b68de65c90aad8cd0b343018e3": {
+      "text": "or learn about the scope of",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "c2a8350e59a1c37f597e36d7ca763f8f64a8aeb4ea22d5713fde294c3d416f1f": {
+      "text": "new questions.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "d4f201b728d644bac9523ed25414820eb05d3256251516c3e6c340daf5da5a95": {
+      "text": "a visual identity project ↗",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
+      "reviewed": true,
+      "provenance": "manual-editorial-v1"
+    },
+    "4ea6c03ef41419d54e94457d28de3e4ecda612d3b2071c870a5bc506d5bfd9d0": {
+      "text": "Sometimes the idea I like most is the one that makes a piece hardest to read. I go back to what the project needs to solve and change the design where it makes sense.",
+      "engine": "google-basic-v2:nmt:pt-en:text:ast-v1",
       "reviewed": true,
       "provenance": "manual-editorial-v1"
     }

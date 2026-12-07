@@ -30,7 +30,7 @@ export function englishPaths(){
 }
 export async function englishMetadata(parts:string[]):Promise<Metadata>{
  const key=parts.join('/');const page=pages[key as keyof typeof pages];const pathname='/en'+(key?'/'+key:'');
- if(page){const metadata=key==='blog'?{...page.metadata,robots:{index:translatedPublishedPosts.length>0,follow:true}}:page.metadata;return localizedMetadata(metadata,originalPath(pathname),'en');}
+ if(page){const metadata=key==='blog'?{...page.metadata,robots:{index:translatedPublishedPosts.length>0,follow:true}}:page.metadata;const localized=localizedMetadata(metadata,originalPath(pathname),'en');return key===''?{...localized,title:{absolute:localized.title as string}}:localized;}
  if(parts[0]==='projects'&&parts.length===2)return localizedMetadata(await projectMetadata({params:Promise.resolve({slug:parts[1]}),locale:'en'}),`/projetos/${parts[1]}`,'en');
  if(parts[0]==='blog'&&parts.length===2)return localizedMetadata(await articleMetadata({params:Promise.resolve({slug:parts[1]}),locale:'en'}),`/blog/${parts[1]}`,'en');
  if(parts[0]==='blog'&&parts[1]==='category'&&parts.length===3){const category=parts[2] as JournalCategory;const name=journalCategoryLabels.en[category];return localizedMetadata({title:`${name} — Pausa do café`,description:categoryIntroductions.en[category],robots:{index:categoryIsIndexable(publishedJournalPosts,category,'en'),follow:true}},`/blog/categoria/${parts[2]}`,'en');}

@@ -5,11 +5,13 @@ import {languagePeer} from '@/i18n/routes';
 import {siteOrigin} from '@/lib/site-origin';
 import {categoryIsIndexable} from '@/content/journal-taxonomy';
 import type {JournalCategory} from '@/content/journal';
+import {commercialSeoApproved, commercialServices} from '@/content/commercial-services';
 
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = ['/', '/projetos', '/sobre', '/contato', '/privacidade', ...projects.map(project => `/projetos/${project.slug}`)];
+  if (commercialSeoApproved) pages.push(...Object.keys(commercialServices).map(slug => `/servicos/${slug}`));
   const translatedBlog = publishedJournalPosts.some(post => post.translations?.en);
   if (indexJournal) pages.push('/blog', ...publishedJournalCategories.filter(category => categoryIsIndexable(publishedJournalPosts, category)).map(category => `/blog/categoria/${category}`));
 

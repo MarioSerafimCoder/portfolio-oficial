@@ -6,7 +6,8 @@ import { usePathname } from 'next/navigation';
 import { site } from '@/content/site';
 import { briefingText, deliveryPayload, mailtoDraft, emlDraft } from '@/lib/contact.mjs';
 import { trackEvent } from '@/lib/analytics';
-const options = ['Identidade visual', 'Branding', 'Direção de arte', 'Site ou experiência digital', 'Ainda não tenho certeza'];
+import {trustedContactReceipt, trackConfirmedLead, contactRequestId} from '@/lib/lead-receipt';
+const options = ['Identidade visual', 'Branding', 'Design editorial, catálogo ou apresentação', 'Direção de arte', 'Site ou experiência digital', 'Ainda não tenho certeza'];
 const endpoint = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT || 'https://script.google.com/macros/s/AKfycbyulPLIGLCQKtFhvcvRvz69KwrZIc4S_2TcQNU-4rWDanoisOmVMlyoATYTnHx3pToU/exec';
 // A collector may subscribe to this event. No visitor fields leave through analytics.
 function track(name: string) { window.dispatchEvent(new CustomEvent('portfolio:analytics', { detail: { event: name, form: 'contact' } })); }
@@ -14,7 +15,7 @@ export function ContactForm() {
     const { i18nText, i18nHref, locale } = useSiteTranslation();
     const id = useId().replace(/:/g, '');
     const [step, setStep] = useState(1);
-    const [data, setData] = useState({ name: '', email: '', type: '', industry: '', budget: '', whatsapp: '', description: '', website: '' });
+    const [data, setData] = useState({ name: '', email: '', type: '', industry: '', budget: '', whatsapp: '', description: '', website: '', deadline: '' });
     const [feedback, setFeedback] = useState('');
     const [sending, setSending] = useState(false);
     const [sent, setSent] = useState(false);
@@ -31,6 +32,13 @@ export function ContactForm() {
         payload: ReturnType<typeof deliveryPayload>;
     } | null>(null);
     const started = useRef(false);
+    const leadId = useRef('');
+    const confirmedLeads = useRef(new Set<string>());
+    useEffect(() => {
+        const service = new URLSearchParams(location.search).get('servico');
+        const type = service === 'identidade-visual' ? options[0] : service === 'design-editorial' ? options[2] : '';
+        if (type) setData(data => ({...data, type}));
+    }, []);
     const moveFocus = useRef(false);
     const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
     useEffect(() => { if (moveFocus.current)
@@ -49,7 +57,7 @@ export function ContactForm() {
             }
             catch { }
             const message = event.data;
-            if (!trusted || !activeToken.current || message?.source !== 'mario-portfolio-contact' || message.token !== activeToken.current)
+            if (!trusted || !trustedContactReceipt(event, frame.current, activeToken.current))
                 return;
             if (timer.current)
                 clearTimeout(timer.current);
@@ -61,6 +69,7 @@ export function ContactForm() {
                 setSent(true);
                 setFeedback('');
                 track('contact_form_success');
+                trackConfirmedLead(leadId.current, confirmedLeads.current);
             }
             else {
                 setFeedback(locale==='en' ? i18nText('Não foi possível enviar. Seus dados foram preservados. Tente novamente ou use o e-mail abaixo.') : message.message || 'Não foi possível enviar. Seus dados foram preservados. Tente novamente ou use o e-mail abaixo.');
@@ -84,13 +93,14 @@ export function ContactForm() {
     function change(key: keyof typeof data, value: string) { if (!started.current && key !== 'website') {
         started.current = true;
         trackEvent('contact_form_start');
+        trackEvent('form_start', {form_id: 'contact'});
     } setData(d => ({ ...d, [key]: value })); setErrors(e => ({ ...e, [key]: touched.current.has(key) ? fieldError(key, value) : '' })); }
     function next(e: React.FormEvent) { e.preventDefault(); if (!data.type) {
         setErrors({ type: 'Escolha a opção que mais se aproxima da sua ideia.' });
         document.getElementById(`${id}-type-0`)?.focus();
         return;
     } moveFocus.current = true; setStep(2); setFeedback(''); track('contact_step_1_complete'); track('contact_step_2_view'); }
-    function send(e: React.FormEvent) {
+    async function send(e: React.FormEvent) {
         e.preventDefault();
         if (inFlight.current || sent)
             return;
@@ -114,8 +124,11 @@ export function ContactForm() {
         const token = crypto.randomUUID();
         activeToken.current = token;
         const key = JSON.stringify(data);
-        if (previous.current?.key !== key)
+        inFlight.current = true;
+        if (previous.current?.key !== key) {
+            leadId.current = await contactRequestId(key);
             previous.current = { key, payload: deliveryPayload(data, window.location.origin + window.location.pathname + '#contato') };
+        }
         const payload = { ...previous.current!.payload, token };
         for (const [key, value] of Object.entries(payload)) {
             const input = form.elements.namedItem(key) as HTMLInputElement;
@@ -124,7 +137,7 @@ export function ContactForm() {
         inFlight.current = true;
         setSending(true);
         setFeedback('Enviando sua solicitação…');
-        trackEvent('contact_form_submit', { area: data.industry || 'não informada' });
+        trackEvent('contact_form_submit', {form_id: 'contact'});
         try {
             form.submit();
             timer.current = setTimeout(() => { inFlight.current = false; setSending(false); setFeedback('A confirmação está demorando. Seus dados continuam aqui. Você pode aguardar, tentar novamente ou usar o e-mail direto.'); track('contact_form_error'); }, 25000);
@@ -157,6 +170,7 @@ export function ContactForm() {
    <label className="contact-honeypot" htmlFor={`${id}-website`} aria-hidden="true">{i18nText("Deixe este campo vazio")}<input id={`${id}-website`} type="text" name="website" tabIndex={-1} autoComplete="off" value={data.website} onChange={e => change('website', e.target.value)}/></label>
    <div className="contact-fields">{i18nText((['name', 'email', 'whatsapp'] as const).map(key => <label key={key} htmlFor={`${id}-${key}`}>{i18nText(key === 'name' ? 'Nome' : key === 'email' ? 'E-mail' : 'WhatsApp')} {i18nText(key === 'whatsapp' && <span className="optional">{i18nText("opcional")}</span>)}<input id={`${id}-${key}`} name={key} aria-label={i18nText(key === 'name' ? 'Nome' : key === 'email' ? 'E-mail' : 'WhatsApp opcional')} type={key === 'email' ? 'email' : key === 'whatsapp' ? 'tel' : 'text'} autoComplete={key === 'whatsapp' ? 'tel' : key} disabled={sending} required={key !== 'whatsapp'} maxLength={key === 'email' ? 180 : key === 'whatsapp' ? 40 : 100} value={data[key]} onChange={e => change(key, e.target.value)} onBlur={() => validate(key)} aria-invalid={!!errors[key]} aria-describedby={errors[key] ? `${id}-${key}-error` : undefined}/>{i18nText(errors[key] && <span id={`${id}-${key}-error`} className="field-error" role="alert">{i18nText(errors[key])}</span>)}</label>))}</div>
    <label htmlFor={`${id}-description`}>{i18nText("Breve descri\u00E7\u00E3o do projeto ")}<span className="optional">{i18nText("opcional")}</span><textarea disabled={sending} id={`${id}-description`} maxLength={750} rows={3} value={data.description} onChange={e => change('description', e.target.value)}/></label>
+   <div className="contact-fields"><label htmlFor={`${id}-deadline`}>{i18nText('Prazo pretendido')} <span className="optional">{i18nText('opcional')}</span><input id={`${id}-deadline`} disabled={sending} maxLength={80} value={data.deadline} onChange={e => change('deadline', e.target.value)}/></label><label htmlFor={`${id}-budget`}>{i18nText('Orçamento aproximado')} <span className="optional">{i18nText('opcional')}</span><input id={`${id}-budget`} disabled={sending} maxLength={80} value={data.budget} onChange={e => change('budget', e.target.value)}/></label></div>
    <div className="form-buttons"><button className="text-button" type="button" disabled={sending} onClick={() => { moveFocus.current = true; setStep(1); setFeedback(''); }}>{i18nText("\u2190 Voltar")}</button><button className="pill filled" type="submit" disabled={sending}>{i18nText(sending ? 'Enviando…' : 'Enviar solicitação ↗')}</button></div>
    <p className="form-note">{i18nText("Usarei seus dados apenas para responder e conversar sobre o projeto. ")}<Link href={i18nHref("/privacidade")}>{i18nText("Privacidade")}</Link>{i18nText(".")}</p>
    {i18nText(feedback && <div className="draft-actions"><a className="text-link" href={i18nHref(mailtoDraft(data, site.email,locale))}>{i18nText("Usar meu e-mail \u2197")}</a><button type="button" className="text-button" onClick={copy}>{i18nText("Copiar briefing")}</button><button type="button" className="text-button" onClick={download}>{i18nText("Baixar rascunho")}</button></div>)}

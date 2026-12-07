@@ -1,0 +1,1808 @@
+{
+  "data": "2026-12-07",
+  "status": "Aprovado para publicação em produção",
+  "base_commit": "c1e7fbb9e115c6bb8a982693b8bc402cec832d01",
+  "branch": "codex/seo-comercial-fase3",
+  "commercialSeoApproved": true,
+  "fontes": {
+    "fase2": "Downloads/PLANO-SEO-FASE2-2026-12-07/outputs/fase2",
+    "pesquisa": "Downloads/PESQUISA-SEO-2026-12-07",
+    "pesquisa_repetida": false
+  },
+  "paginas": [
+    {
+      "url": "https://marioserafim.com.br",
+      "path": "/",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": "Diretor de arte e designer gráfico em Fortaleza",
+      "secundarias": [
+        "designer gráfico",
+        "diretor de arte Fortaleza"
+      ],
+      "intencao": "Comparação e contratação",
+      "metadados": {
+        "title": "Diretor de arte e designer gráfico em Fortaleza | Mário Serafim",
+        "description": "Direção de arte, identidade visual e design editorial em Fortaleza para marcas no Brasil. Veja projetos e conte o contexto da sua marca.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [
+        {
+          "origem": "/",
+          "destino": "/servicos/identidade-visual",
+          "contexto": "Atuação"
+        },
+        {
+          "origem": "/",
+          "destino": "/servicos/design-editorial",
+          "contexto": "Atuação"
+        }
+      ],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/en",
+        "/sobre",
+        "/blog",
+        "/contato",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/projetos/eduardo-noronha",
+        "/projetos/amanda-araujo",
+        "/sobre#processo",
+        "/servicos/identidade-visual",
+        "/servicos/design-editorial",
+        "/privacidade"
+      ],
+      "cta": "Contato com contexto, serviço e prazo",
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/en",
+      "path": "/en",
+      "idioma": "en",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Art director and graphic designer in Fortaleza | Mário Serafim",
+        "description": "Art direction, visual identity and editorial design in Fortaleza for brands across Brazil. Explore the work and tell me about your brand.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/en",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/en",
+        "/en/projects",
+        "/",
+        "/en/about",
+        "/en/blog",
+        "/en/contact",
+        "/en/projects/amazonita",
+        "/en/projects/rooftop",
+        "/en/projects/simetria",
+        "/en/projects/eduardo-noronha",
+        "/en/projects/amanda-araujo",
+        "/en/about#processo",
+        "/en/privacy"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/projetos",
+      "path": "/projetos",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Projetos de identidade visual e direção de arte — Mário Serafim",
+        "description": "Identidade visual, branding, direção de arte e design digital por Mário Serafim, diretor de arte em Fortaleza.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/projetos",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/projetos"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/projects"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/projetos"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/contato",
+        "/en/projects",
+        "/sobre",
+        "/blog",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/projetos/eduardo-noronha",
+        "/projetos/amanda-araujo",
+        "/privacidade"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/en/projects",
+      "path": "/en/projects",
+      "idioma": "en",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Visual identity design and art direction projects — Mário Serafim",
+        "description": "Visual identity, branding, art direction and digital design by Mário Serafim, an art director in Fortaleza, Brazil.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/en/projects",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/projetos"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/projects"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/projetos"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/en",
+        "/en/projects",
+        "/en/contact",
+        "/projetos",
+        "/en/about",
+        "/en/blog",
+        "/en/projects/amazonita",
+        "/en/projects/rooftop",
+        "/en/projects/simetria",
+        "/en/projects/eduardo-noronha",
+        "/en/projects/amanda-araujo",
+        "/en/privacy"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/sobre",
+      "path": "/sobre",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Sobre Mário Serafim | Diretor de Arte e Designer — Mário Serafim",
+        "description": "Sou Mário Serafim, diretor de arte em Fortaleza. Trabalho com identidade visual, campanhas e projetos digitais.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/sobre",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/sobre"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/about"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/sobre"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/contato",
+        "/en/about",
+        "/sobre",
+        "/blog",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/blog/quando-o-design-tem-sotaque",
+        "/privacidade"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/en/about",
+      "path": "/en/about",
+      "idioma": "en",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "About Mário Serafim | Art Director and Designer — Mário Serafim",
+        "description": "I&#x27;m Mário Serafim, an art director in Fortaleza, Brazil. I work on visual identity, campaigns and digital projects.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/en/about",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/sobre"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/about"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/sobre"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/en",
+        "/en/projects",
+        "/en/contact",
+        "/sobre",
+        "/en/about",
+        "/en/blog",
+        "/en/projects/amazonita",
+        "/en/projects/rooftop",
+        "/en/projects/simetria",
+        "/en/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento",
+        "/en/privacy"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/contato",
+      "path": "/contato",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Contato para identidade visual e direção de arte — Mário Serafim",
+        "description": "Fale com Mário Serafim, diretor de arte em Fortaleza, sobre identidade visual, branding, campanhas ou projetos digitais.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/contato",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/contato"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/contact"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/contato"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/contato",
+        "/en/contact",
+        "/sobre",
+        "/blog",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/privacidade"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/en/contact",
+      "path": "/en/contact",
+      "idioma": "en",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Contact for visual identity and art direction. — Mário Serafim",
+        "description": "Talk to Mário Serafim, an art director in Fortaleza, Brazil, about visual identity, branding, campaigns or digital projects.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/en/contact",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/contato"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/contact"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/contato"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/en",
+        "/en/projects",
+        "/en/contact",
+        "/contato",
+        "/en/about",
+        "/en/blog",
+        "/en/projects/amazonita",
+        "/en/projects/rooftop",
+        "/en/projects/simetria",
+        "/en/privacy"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/privacidade",
+      "path": "/privacidade",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Privacidade e dados pessoais — Mário Serafim",
+        "description": "Como Mário Serafim usa os dados enviados pelo formulário de contato, pela newsletter e pelas métricas opcionais.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/privacidade",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/privacidade"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/privacy"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/privacidade"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/contato",
+        "/en/privacy",
+        "/sobre",
+        "/blog",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/privacidade"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/en/privacy",
+      "path": "/en/privacy",
+      "idioma": "en",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Privacy and personal data — Mário Serafim",
+        "description": "How Mário Serafim uses the data submitted through the contact form, newsletter, and optional metrics.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/en/privacy",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/privacidade"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/privacy"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/privacidade"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/en",
+        "/en/projects",
+        "/en/contact",
+        "/privacidade",
+        "/en/about",
+        "/en/blog",
+        "/en/projects/amazonita",
+        "/en/projects/rooftop",
+        "/en/projects/simetria",
+        "/en/privacy"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/projetos/amazonita",
+      "path": "/projetos/amazonita",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Amazonita — Direção de arte · Digital · Editorial — Mário Serafim",
+        "description": "A Amazonita já chama atenção sozinha. Meu trabalho era criar uma linguagem visual à altura, sem disputar com a protagonista. Conheça o contexto, as decisões e as aplicações deste projeto de Mário Serafim.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/projetos/amazonita",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/projetos/amazonita"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/projects/amazonita"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/projetos/amazonita"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/contato",
+        "/en/projects/amazonita",
+        "/sobre",
+        "/blog",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/media/amazonita-motion.mp4",
+        "/media/motion/amazonita.mp4",
+        "/projetos/amanda-araujo",
+        "/privacidade"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/en/projects/amazonita",
+      "path": "/en/projects/amazonita",
+      "idioma": "en",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Amazonita — Art direction · Digital · Editorial — Mário Serafim",
+        "description": "Amazonita already draws the eye. My job was to create a visual language to match, without competing with the star of the show. Explore the context, decisions and applications behind this project by Mário Serafim.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/en/projects/amazonita",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/projetos/amazonita"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/projects/amazonita"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/projetos/amazonita"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/en",
+        "/en/projects",
+        "/en/contact",
+        "/projetos/amazonita",
+        "/en/about",
+        "/en/blog",
+        "/en/projects/amazonita",
+        "/en/projects/rooftop",
+        "/en/projects/simetria",
+        "/media/amazonita-motion.mp4",
+        "/media/motion/amazonita.mp4",
+        "/en/projects/amanda-araujo",
+        "/en/privacy"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/projetos/rooftop",
+      "path": "/projetos/rooftop",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Rooftop Arquitetura — Identidade visual · Editorial — Mário Serafim",
+        "description": "Quando o assunto é arquitetura, cada detalhe importa. A identidade precisava ter presença, mas também saber a hora de sair de cena. Conheça o contexto, as decisões e as aplicações deste projeto de Mário Serafim.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/projetos/rooftop",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/projetos/rooftop"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/projects/rooftop"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/projetos/rooftop"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [
+        {
+          "origem": "/projetos/rooftop",
+          "destino": "/servicos/identidade-visual",
+          "contexto": "Serviço relacionado"
+        },
+        {
+          "origem": "/projetos/rooftop",
+          "destino": "/servicos/design-editorial",
+          "contexto": "Serviço relacionado"
+        }
+      ],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/contato",
+        "/en/projects/rooftop",
+        "/sobre",
+        "/blog",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/media/motion/rooftop.mp4",
+        "/servicos/identidade-visual",
+        "/servicos/design-editorial",
+        "/privacidade"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/en/projects/rooftop",
+      "path": "/en/projects/rooftop",
+      "idioma": "en",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Rooftop Arquitetura — Visual identity · Editorial — Mário Serafim",
+        "description": "In architecture, every detail matters. The identity needed to make its presence felt and know when to step aside. Explore the context, decisions and applications behind this project by Mário Serafim.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/en/projects/rooftop",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/projetos/rooftop"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/projects/rooftop"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/projetos/rooftop"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/en",
+        "/en/projects",
+        "/en/contact",
+        "/projetos/rooftop",
+        "/en/about",
+        "/en/blog",
+        "/en/projects/amazonita",
+        "/en/projects/rooftop",
+        "/en/projects/simetria",
+        "/media/motion/rooftop.mp4",
+        "/en/privacy"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/projetos/simetria",
+      "path": "/projetos/simetria",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Simetria Estética — Identidade visual · Sistema gráfico — Mário Serafim",
+        "description": "Uma identidade para transmitir cuidado, equilíbrio e confiança. Sem recorrer à primeira solução visual que todo mundo já viu. Conheça o contexto, as decisões e as aplicações deste projeto de Mário Serafim.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/projetos/simetria",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/projetos/simetria"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/projects/simetria"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/projetos/simetria"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/contato",
+        "/en/projects/simetria",
+        "/sobre",
+        "/blog",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/media/motion/simetria.mp4",
+        "/projetos/eduardo-noronha",
+        "/privacidade"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/en/projects/simetria",
+      "path": "/en/projects/simetria",
+      "idioma": "en",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Simetria Estética — Visual identity · Graphic system — Mário Serafim",
+        "description": "An identity built to convey care, balance and trust, without reaching for the first familiar visual idea. Explore the context, decisions and applications behind this project by Mário Serafim.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/en/projects/simetria",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/projetos/simetria"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/projects/simetria"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/projetos/simetria"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/en",
+        "/en/projects",
+        "/en/contact",
+        "/projetos/simetria",
+        "/en/about",
+        "/en/blog",
+        "/en/projects/amazonita",
+        "/en/projects/rooftop",
+        "/en/projects/simetria",
+        "/media/motion/simetria.mp4",
+        "/en/projects/eduardo-noronha",
+        "/en/privacy"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/projetos/eduardo-noronha",
+      "path": "/projetos/eduardo-noronha",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Eduardo Noronha — Branding · Identidade visual — Mário Serafim",
+        "description": "Clareza para uma advocacia contemporânea. Conheça o contexto, as decisões e as aplicações deste projeto de Mário Serafim.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/projetos/eduardo-noronha",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/projetos/eduardo-noronha"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/projects/eduardo-noronha"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/projetos/eduardo-noronha"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [
+        {
+          "origem": "/projetos/eduardo-noronha",
+          "destino": "/servicos/identidade-visual",
+          "contexto": "Serviço relacionado"
+        }
+      ],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/contato",
+        "/en/projects/eduardo-noronha",
+        "/sobre",
+        "/blog",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/servicos/identidade-visual",
+        "/projetos/amanda-araujo",
+        "/privacidade"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/en/projects/eduardo-noronha",
+      "path": "/en/projects/eduardo-noronha",
+      "idioma": "en",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Eduardo Noronha — Branding · Visual Identity — Mário Serafim",
+        "description": "Clarity for contemporary legal practice. Explore the context, decisions and applications behind this project by Mário Serafim.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/en/projects/eduardo-noronha",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/projetos/eduardo-noronha"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/projects/eduardo-noronha"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/projetos/eduardo-noronha"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/en",
+        "/en/projects",
+        "/en/contact",
+        "/projetos/eduardo-noronha",
+        "/en/about",
+        "/en/blog",
+        "/en/projects/amazonita",
+        "/en/projects/rooftop",
+        "/en/projects/simetria",
+        "/en/projects/amanda-araujo",
+        "/en/privacy"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/projetos/amanda-araujo",
+      "path": "/projetos/amanda-araujo",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Amanda Araújo — Branding · Identidade visual — Mário Serafim",
+        "description": "Confiança com uma expressão mais próxima. Conheça o contexto, as decisões e as aplicações deste projeto de Mário Serafim.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/projetos/amanda-araujo",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/projetos/amanda-araujo"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/projects/amanda-araujo"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/projetos/amanda-araujo"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [
+        {
+          "origem": "/projetos/amanda-araujo",
+          "destino": "/servicos/identidade-visual",
+          "contexto": "Serviço relacionado"
+        }
+      ],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/contato",
+        "/en/projects/amanda-araujo",
+        "/sobre",
+        "/blog",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/servicos/identidade-visual",
+        "/projetos/eduardo-noronha",
+        "/privacidade"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/en/projects/amanda-araujo",
+      "path": "/en/projects/amanda-araujo",
+      "idioma": "en",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Amanda Araújo — Branding · Visual Identity — Mário Serafim",
+        "description": "Trust with a more approachable identity. Explore the context, decisions and applications behind this project by Mário Serafim.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/en/projects/amanda-araujo",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/projetos/amanda-araujo"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/projects/amanda-araujo"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/projetos/amanda-araujo"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/en",
+        "/en/projects",
+        "/en/contact",
+        "/projetos/amanda-araujo",
+        "/en/about",
+        "/en/blog",
+        "/en/projects/amazonita",
+        "/en/projects/rooftop",
+        "/en/projects/simetria",
+        "/en/projects/eduardo-noronha",
+        "/en/privacy"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/blog",
+      "path": "/blog",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Pausa do café — textos sobre design e direção de arte — Mário Serafim",
+        "description": "Reflexões de Mário Serafim sobre design, direção de arte, branding, processos criativos, tecnologia e referências.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/blog",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/blog"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/blog"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/blog"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/",
+        "/en/blog",
+        "/projetos",
+        "/sobre",
+        "/blog",
+        "/contato",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/blog/categoria/referencias",
+        "/blog/categoria/tecnologia",
+        "/blog/categoria/branding",
+        "/blog/categoria/direcao-de-arte",
+        "/feed.xml",
+        "/blog/quando-o-design-tem-sotaque",
+        "/blog/o-que-um-portfolio-poe-em-circulacao-2026-11-12",
+        "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+        "/blog/design-nao-e-arte-e-outros-absurdos-que-espalham-por-ai",
+        "/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento",
+        "/privacidade"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/en/blog",
+      "path": "/en/blog",
+      "idioma": "en",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Institucional ou navegação",
+      "metadados": {
+        "title": "Pausa do café — writing on design and art direction — Mário Serafim",
+        "description": "Reflections by Mário Serafim on design, art direction, branding, creative processes, technology, and references.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/en/blog",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/blog"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/blog"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/blog"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/en",
+        "/blog",
+        "/en/projects",
+        "/en/about",
+        "/en/blog",
+        "/en/contact",
+        "/en/projects/amazonita",
+        "/en/projects/rooftop",
+        "/en/projects/simetria",
+        "/en/blog/category/direcao-de-arte",
+        "/en/feed.xml",
+        "/en/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento",
+        "/en/privacy"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/blog/quando-o-design-tem-sotaque",
+      "path": "/blog/quando-o-design-tem-sotaque",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Informacional e editorial",
+      "metadados": {
+        "title": "Quando o design tem sotaque — Mário Serafim",
+        "description": "Fortaleza pegou uma rede de dormir e transformou em árvore de Natal. Uma ideia que faz a gente pensar: por que diabos procuramos tanta inspiração lá fora quando temos tanta coisa interessante debaixo do nosso nariz? Bora conversar sobre design, identidade cultural e essa nossa mania de achar que tudo que vem de fora é melhor.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/blog/quando-o-design-tem-sotaque",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/blog/quando-o-design-tem-sotaque"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/blog/quando-o-design-tem-sotaque"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/sobre",
+        "/blog",
+        "/contato",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/blog/categoria/referencias",
+        "/privacidade#regras-da-conversa",
+        "/privacidade",
+        "/blog/o-que-um-portfolio-poe-em-circulacao-2026-11-12",
+        "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+        "/blog/design-nao-e-arte-e-outros-absurdos-que-espalham-por-ai"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/blog/o-que-um-portfolio-poe-em-circulacao-2026-11-12",
+      "path": "/blog/o-que-um-portfolio-poe-em-circulacao-2026-11-12",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Informacional e editorial",
+      "metadados": {
+        "title": "Se todo mundo pode usar sua arte, o que ainda é seu? — Mário Serafim",
+        "description": "Publicar uma obra na internet significa abrir mão do controle sobre ela? Uma reflexão sobre direitos autorais, inteligência artificial e os limites entre compartilhar conhecimento, valorizar a criatividade e proteger o trabalho de quem cria.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/blog/o-que-um-portfolio-poe-em-circulacao-2026-11-12",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/blog/o-que-um-portfolio-poe-em-circulacao-2026-11-12"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/blog/o-que-um-portfolio-poe-em-circulacao-2026-11-12"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/sobre",
+        "/blog",
+        "/contato",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/blog/categoria/tecnologia",
+        "/privacidade#regras-da-conversa",
+        "/privacidade",
+        "/blog/quando-o-design-tem-sotaque",
+        "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+        "/blog/design-nao-e-arte-e-outros-absurdos-que-espalham-por-ai"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+      "path": "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Informacional e editorial",
+      "metadados": {
+        "title": "O novo logo da Caixa e a pressa de ter razão — Mário Serafim",
+        "description": "A nova identidade da Caixa mal chegou e o debate na internet tá pegando fogo. Entre críticas apressadas e apego à memória visual, trago aqui meus dois centavos sobre como confundimos gosto pessoal com análise técnica e esquecemos que uma marca vai muito além do logotipo...",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [
+        {
+          "origem": "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+          "destino": "/servicos/identidade-visual",
+          "contexto": "Conceito e contexto do sistema"
+        },
+        {
+          "origem": "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+          "destino": "/projetos/eduardo-noronha",
+          "contexto": "Exemplo de sistema"
+        }
+      ],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/sobre",
+        "/blog",
+        "/contato",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/blog/categoria/branding",
+        "/privacidade#regras-da-conversa",
+        "/privacidade",
+        "/blog/quando-o-design-tem-sotaque",
+        "/blog/o-que-um-portfolio-poe-em-circulacao-2026-11-12",
+        "/blog/design-nao-e-arte-e-outros-absurdos-que-espalham-por-ai",
+        "/projetos/eduardo-noronha",
+        "/servicos/identidade-visual"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/blog/design-nao-e-arte-e-outros-absurdos-que-espalham-por-ai",
+      "path": "/blog/design-nao-e-arte-e-outros-absurdos-que-espalham-por-ai",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Informacional e editorial",
+      "metadados": {
+        "title": "Design não é arte, e outros absurdos que espalham por ai. — Mário Serafim",
+        "description": "Reflexão sobre a relação entre arte e design, questionando a necessidade de separar expressão artística e funcionalidade.  Mais do que resolver problemas, o design também comunica, provoca emoções e constrói significados. A reflexão central é que reconhecer a influência da arte não diminui o caráter estratégico do design, mas amplia suas possibilidades e reforça sua dimensão humana.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/blog/design-nao-e-arte-e-outros-absurdos-que-espalham-por-ai",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/blog/design-nao-e-arte-e-outros-absurdos-que-espalham-por-ai"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/blog/design-nao-e-arte-e-outros-absurdos-que-espalham-por-ai"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/sobre",
+        "/blog",
+        "/contato",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/blog/categoria/direcao-de-arte",
+        "/privacidade#regras-da-conversa",
+        "/privacidade",
+        "/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento",
+        "/blog/quando-o-design-tem-sotaque",
+        "/blog/o-que-um-portfolio-poe-em-circulacao-2026-11-12"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento",
+      "path": "/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Informacional e editorial",
+      "metadados": {
+        "title": "Designers em tempos de IA: o futuro da profissão — Mário Serafim",
+        "description": "Como a inteligência artificial está mudando o trabalho dos designers? Uma reflexão sobre criatividade, mercado, pensamento crítico e o futuro da profissão.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/",
+        "/en/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento",
+        "/projetos",
+        "/sobre",
+        "/blog",
+        "/contato",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/blog/categoria/direcao-de-arte",
+        "/privacidade#regras-da-conversa",
+        "/privacidade",
+        "/blog/design-nao-e-arte-e-outros-absurdos-que-espalham-por-ai",
+        "/blog/quando-o-design-tem-sotaque",
+        "/blog/o-que-um-portfolio-poe-em-circulacao-2026-11-12"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/en/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento",
+      "path": "/en/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento",
+      "idioma": "en",
+      "palavra_chave_principal": null,
+      "secundarias": [],
+      "intencao": "Informacional e editorial",
+      "metadados": {
+        "title": "Designers in the age of AI: the future of the profession — Mário Serafim",
+        "description": "How is artificial intelligence changing the work of designers? A reflection on creativity, the market, critical thinking, and the future of the profession.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/en/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento"
+          },
+          {
+            "idioma": "en",
+            "url": "https://marioserafim.com.br/en/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento"
+          }
+        ]
+      },
+      "projetos_relacionados": [],
+      "links_internos": [],
+      "links_rastreaveis_html": [
+        "/en",
+        "/blog/designers-em-tempos-de-ia-estamos-terceirizando-ate-o-pensamento",
+        "/en/projects",
+        "/en/about",
+        "/en/blog",
+        "/en/contact",
+        "/en/projects/amazonita",
+        "/en/projects/rooftop",
+        "/en/projects/simetria",
+        "/en/blog/category/direcao-de-arte",
+        "/en/privacy#regras-da-conversa",
+        "/en/privacy"
+      ],
+      "cta": null,
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "existente",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/servicos/identidade-visual",
+      "path": "/servicos/identidade-visual",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": "identidade visual para empresas",
+      "secundarias": [
+        "branding",
+        "manual de marca",
+        "rebranding"
+      ],
+      "intencao": "Comparação e contratação",
+      "metadados": {
+        "title": "Identidade visual para empresas | Mário Serafim",
+        "description": "Identidade visual com conceito, sistema gráfico e aplicações. Conheça projetos de Mário Serafim e converse sobre o momento da sua marca.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/servicos/identidade-visual",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/servicos/identidade-visual"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/servicos/identidade-visual"
+          }
+        ]
+      },
+      "projetos_relacionados": [
+        "eduardo-noronha",
+        "amanda-araujo",
+        "rooftop"
+      ],
+      "links_internos": [
+        {
+          "origem": "/servicos/identidade-visual",
+          "destino": "/contato?servico=identidade-visual#contato",
+          "contexto": "Conversar sobre minha identidade visual"
+        },
+        {
+          "origem": "/servicos/identidade-visual",
+          "destino": "/projetos/eduardo-noronha",
+          "contexto": "Projeto relacionado"
+        },
+        {
+          "origem": "/servicos/identidade-visual",
+          "destino": "/projetos/amanda-araujo",
+          "contexto": "Projeto relacionado"
+        },
+        {
+          "origem": "/servicos/identidade-visual",
+          "destino": "/projetos/rooftop",
+          "contexto": "Projeto relacionado"
+        },
+        {
+          "origem": "/servicos/identidade-visual",
+          "destino": "/servicos/design-editorial",
+          "contexto": "Serviço complementar"
+        },
+        {
+          "origem": "/servicos/identidade-visual",
+          "destino": "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+          "contexto": "Leitura de apoio"
+        }
+      ],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/contato",
+        "/sobre",
+        "/blog",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/projetos/eduardo-noronha",
+        "/projetos/amanda-araujo",
+        "/contato?servico=identidade-visual#contato",
+        "/servicos/design-editorial",
+        "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+        "/privacidade"
+      ],
+      "cta": "Conversar sobre minha identidade visual",
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "aprovada para o escopo apresentado",
+        "google_indexacao_confirmada": false
+      }
+    },
+    {
+      "url": "https://marioserafim.com.br/servicos/design-editorial",
+      "path": "/servicos/design-editorial",
+      "idioma": "pt-BR",
+      "palavra_chave_principal": "design editorial e apresentações comerciais",
+      "secundarias": [
+        "catálogo comercial",
+        "apresentação institucional",
+        "diagramação"
+      ],
+      "intencao": "Comparação e contratação",
+      "metadados": {
+        "title": "Design editorial, catálogos e apresentações | Mário Serafim",
+        "description": "Catálogos e apresentações com hierarquia, clareza e coerência de marca. Conheça o processo de Mário Serafim e converse sobre seu material.",
+        "robots": "index, follow",
+        "canonical": "https://marioserafim.com.br/servicos/design-editorial",
+        "hreflang": [
+          {
+            "idioma": "pt-BR",
+            "url": "https://marioserafim.com.br/servicos/design-editorial"
+          },
+          {
+            "idioma": "x-default",
+            "url": "https://marioserafim.com.br/servicos/design-editorial"
+          }
+        ]
+      },
+      "projetos_relacionados": [
+        "rooftop"
+      ],
+      "links_internos": [
+        {
+          "origem": "/servicos/design-editorial",
+          "destino": "/contato?servico=design-editorial#contato",
+          "contexto": "Conversar sobre meu catálogo ou apresentação"
+        },
+        {
+          "origem": "/servicos/design-editorial",
+          "destino": "/projetos/rooftop",
+          "contexto": "Projeto relacionado"
+        },
+        {
+          "origem": "/servicos/design-editorial",
+          "destino": "/servicos/identidade-visual",
+          "contexto": "Serviço complementar"
+        }
+      ],
+      "links_rastreaveis_html": [
+        "/",
+        "/projetos",
+        "/contato",
+        "/sobre",
+        "/blog",
+        "/projetos/amazonita",
+        "/projetos/rooftop",
+        "/projetos/simetria",
+        "/contato?servico=design-editorial#contato",
+        "/servicos/identidade-visual",
+        "/privacidade"
+      ],
+      "cta": "Conversar sobre meu catálogo ou apresentação",
+      "indexacao": {
+        "no_sitemap": true,
+        "aprovacao_comercial": "aprovada para o escopo apresentado",
+        "google_indexacao_confirmada": false
+      }
+    }
+  ],
+  "links_internos": [
+    {
+      "origem": "/",
+      "destino": "/servicos/identidade-visual",
+      "contexto": "Atuação"
+    },
+    {
+      "origem": "/servicos/identidade-visual",
+      "destino": "/contato?servico=identidade-visual#contato",
+      "contexto": "Conversar sobre minha identidade visual"
+    },
+    {
+      "origem": "/servicos/identidade-visual",
+      "destino": "/projetos/eduardo-noronha",
+      "contexto": "Projeto relacionado"
+    },
+    {
+      "origem": "/projetos/eduardo-noronha",
+      "destino": "/servicos/identidade-visual",
+      "contexto": "Serviço relacionado"
+    },
+    {
+      "origem": "/servicos/identidade-visual",
+      "destino": "/projetos/amanda-araujo",
+      "contexto": "Projeto relacionado"
+    },
+    {
+      "origem": "/projetos/amanda-araujo",
+      "destino": "/servicos/identidade-visual",
+      "contexto": "Serviço relacionado"
+    },
+    {
+      "origem": "/servicos/identidade-visual",
+      "destino": "/projetos/rooftop",
+      "contexto": "Projeto relacionado"
+    },
+    {
+      "origem": "/projetos/rooftop",
+      "destino": "/servicos/identidade-visual",
+      "contexto": "Serviço relacionado"
+    },
+    {
+      "origem": "/servicos/identidade-visual",
+      "destino": "/servicos/design-editorial",
+      "contexto": "Serviço complementar"
+    },
+    {
+      "origem": "/",
+      "destino": "/servicos/design-editorial",
+      "contexto": "Atuação"
+    },
+    {
+      "origem": "/servicos/design-editorial",
+      "destino": "/contato?servico=design-editorial#contato",
+      "contexto": "Conversar sobre meu catálogo ou apresentação"
+    },
+    {
+      "origem": "/servicos/design-editorial",
+      "destino": "/projetos/rooftop",
+      "contexto": "Projeto relacionado"
+    },
+    {
+      "origem": "/projetos/rooftop",
+      "destino": "/servicos/design-editorial",
+      "contexto": "Serviço relacionado"
+    },
+    {
+      "origem": "/servicos/design-editorial",
+      "destino": "/servicos/identidade-visual",
+      "contexto": "Serviço complementar"
+    },
+    {
+      "origem": "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+      "destino": "/servicos/identidade-visual",
+      "contexto": "Conceito e contexto do sistema"
+    },
+    {
+      "origem": "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+      "destino": "/projetos/eduardo-noronha",
+      "contexto": "Exemplo de sistema"
+    },
+    {
+      "origem": "/servicos/identidade-visual",
+      "destino": "/blog/o-novo-logo-da-caixa-e-a-pressa-de-ter-razao",
+      "contexto": "Leitura de apoio"
+    }
+  ],
+  "clusters_editoriais": [
+    {
+      "id": "C1",
+      "tema": "Identidade em uso",
+      "pagina": "/servicos/identidade-visual",
+      "pautas": [
+        "ED001",
+        "ED003",
+        "ED028",
+        "ED033"
+      ],
+      "projetos": [
+        "eduardo-noronha",
+        "amanda-araujo"
+      ],
+      "ponte": "Artigo explica decisão; case demonstra; serviço delimita; contato qualifica",
+      "status": "planejamento; sem novos artigos"
+    },
+    {
+      "id": "C2",
+      "tema": "Material comercial que funciona no uso",
+      "pagina": "/servicos/design-editorial",
+      "pautas": [
+        "ED010",
+        "ED019",
+        "ED022"
+      ],
+      "projetos": [
+        "amazonita",
+        "rooftop"
+      ],
+      "ponte": "Explicar informação e revisão sem transformar estudo conceitual em cliente",
+      "status": "planejamento; sem novos artigos"
+    },
+    {
+      "id": "C3",
+      "tema": "Direção e colaboração",
+      "pagina": "/servicos/direcao-de-arte",
+      "pautas": [
+        "ED044",
+        "ED048",
+        "ED057"
+      ],
+      "projetos": [
+        "amazonita"
+      ],
+      "ponte": "Publicar só após confirmar capacidade e autorização",
+      "status": "não publicado"
+    },
+    {
+      "id": "C4",
+      "tema": "Voz e repertório",
+      "pagina": "/",
+      "pautas": [
+        "ED055",
+        "ED056"
+      ],
+      "projetos": [],
+      "ponte": "Preservar personalidade do blog; não exigir CTA de venda em toda reflexão",
+      "status": "planejamento; sem novos artigos"
+    }
+  ],
+  "regras_indexacao": {
+    "categorias": "Preservar categoryIsIndexable: três artigos públicos distintos por idioma; abaixo disso noindex,follow e fora do sitemap.",
+    "rascunhos": "Fora do inventário público",
+    "servicos": "Duas páginas comerciais aprovadas: index,follow e no sitemap. Direção de arte e traduções novas permanecem excluídas.",
+    "ingles": "Versões existentes preservadas. Novos serviços apenas em PT: tradução e revisão EN pendentes; sem hreflang ou rotas incompletas."
+  },
+  "pendencias": [
+    {
+      "id": "P2",
+      "url": "/servicos/direcao-de-arte",
+      "decisao": "Criar após capacidade confirmada",
+      "objetivo": "Gerar contato qualificado com escopo compatível",
+      "publico": "Marcas, agências e equipes internas",
+      "keyword": "direção de arte freelancer",
+      "secundarias": "direção criativa, freelancer",
+      "intencao": "Comparação e contratação",
+      "title": "Direção de arte para marcas e projetos | Mário Serafim",
+      "description": "Direção de arte do conceito aos desdobramentos, com atenção à identidade da marca. Veja projetos e consulte disponibilidade para o seu escopo.",
+      "h1": "Direção de arte que mantém o projeto inteiro",
+      "h2": "Conceito e linguagem; Desdobramentos; Colaboração com equipes; Projetos; Disponibilidade; Perguntas",
+      "conteudo": "Amazonita com créditos, licenças e escopo; sem promessa de disponibilidade imediata; Explicar problema, escopo, entregáveis, processo, responsabilidades, prazos a combinar e limites.",
+      "projetos": "amazonita",
+      "prova": "Créditos e decisões verificáveis; conceitos identificados; nenhum resultado financeiro inventado",
+      "faq": "O que preciso enviar? Quais aplicações entram? Como são combinados prazo, revisões e entrega? Atende remotamente?",
+      "links": "Home, projeto pertinente, artigo de apoio e destino de contato existente",
+      "cta": "Consultar disponibilidade",
+      "schema": "Person compartilhada, WebPage, Service e BreadcrumbList nas páginas de serviço; sem ratings ou FAQ rich result prometido",
+      "sucesso": "Contato qualificado atribuível e escopo compatível; diagnóstico separado de indexação, exposição e conversão",
+      "evidencia": "N01,N02; F427",
+      "indice": "index,follow apenas quando completa, original, pública e aprovada",
+      "status": "Briefing técnico apenas; nenhuma rota criada"
+    },
+    "Amazonita excluída das novas páginas enquanto direitos/conflito Granistone não forem confirmados.",
+    "Revisar traduções antes de habilitar versões inglesas dos serviços.",
+    "Verificar painel GA4/medição otimizada e recebimento legítimo antes da liberação."
+  ],
+  "limitacoes": [
+    "Keywords e segmentos são hipóteses sem KD ou demanda comercial comprovada.",
+    "Arquitetura é hipótese; Rooftop é estudo conceitual.",
+    "Auditoria pública confere HTTP e SEO, não confirma indexação pelo Google ou SHA do deploy no painel Cloudflare."
+  ],
+  "ramo_publicacao": "main",
+  "autorizacao": "Mário solicitou publicar e deixar online, incluindo envio ao GitHub, em 07/12/2026."
+}

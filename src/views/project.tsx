@@ -8,6 +8,8 @@ import { notFound } from 'next/navigation';
 import '@/app/case-overview.css';
 import dimensions from '@/content/media-dimensions.json';
 import { projects } from '@/content/projects';
+import {commercialServices, serviceForProject} from '@/content/commercial-services';
+import '@/app/services.css';
 import { CaseRail, CaseViewTracker, Video } from '@/components/case';
 import { WhatsAppLink } from '@/components/whatsapp-link';
 const origin = (process.env.NEXT_PUBLIC_SITE_URL || 'https://marioserafim.com.br').replace(/\/$/, '');
@@ -68,6 +70,7 @@ export default async function Case({ params, locale = "pt" }: Props & {
     <section className="case-result section-wrap"><span className="eyebrow">{i18nText("Resultado")}</span><p>{i18nText(project.result)}</p></section>
     {i18nText(project.testimonial && <section className="case-testimonial section-wrap"><span className="eyebrow">{i18nText("Depoimento")}</span><blockquote><p>{i18nText(project.testimonial.quote)}</p><cite>{i18nText(project.testimonial.author)}</cite></blockquote></section>)}
     <section className="case-credits section-wrap"><span className="eyebrow">{i18nText("Cr\u00E9ditos")}</span><p>{i18nText(project.credits)}</p></section>
+    {locale === 'pt' && serviceForProject(slug).length > 0 && <nav className="case-related-services section-wrap" aria-label="Serviços relacionados"><span className="eyebrow">Do projeto ao seu contexto</span><div>{serviceForProject(slug).map(key => <Link className="text-link" key={key} href={`/servicos/${key}`}>{commercialServices[key].label} ↗</Link>)}</div></nav>}
     <section className="case-contact section-wrap"><span className="eyebrow">{i18nText("Tem uma ideia em mente?")}</span><h2>{i18nText("Vamos conversar sobre o seu projeto.")}</h2><div><Link className="pill filled" href={i18nHref("/contato")}>{i18nText("Entrar em contato \u2197")}</Link><WhatsAppLink context={`o projeto ${project.name}`} className="text-link"/></div></section>
     <nav className="case-navigation section-wrap" aria-label={i18nText("Navegar entre projetos")}><Link href={i18nHref(`/projetos/${previous.slug}`)}><span className="eyebrow">{i18nText("\u2190 Projeto anterior")}</span><strong>{i18nText(previous.name)}</strong></Link><Link href={i18nHref(`/projetos/${next.slug}`)}><span className="eyebrow">{i18nText("Pr\u00F3ximo projeto \u2192")}</span><strong>{i18nText(next.name)}</strong></Link></nav>
   </main>;
