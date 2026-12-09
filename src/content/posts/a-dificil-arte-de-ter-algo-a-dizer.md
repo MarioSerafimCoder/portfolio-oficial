@@ -1,6 +1,10 @@
 ---
 title: A difícil arte de ter algo a dizer
-summary: Resumo do artigo
+summary: A inteligência artificial tornou mais fácil criar apresentações, mas
+  será que estamos comunicando melhor? Uma reflexão sobre o papel do design, da
+  narrativa visual e do pensamento crítico em um cenário onde produzir conteúdo
+  é cada vez mais rápido, mas ter algo relevante a dizer continua sendo um
+  desafio.
 category: processo
 status: published
 cover: /media/blog/b4d97ba5-14f6-4f8f-b8ce-fb442f8f4b5b.jpg
