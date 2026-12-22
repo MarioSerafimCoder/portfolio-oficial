@@ -7,6 +7,7 @@ summary: Fortaleza transformou uma rede de dormir em árvore de Natal. Enquanto
 category: referencias
 status: published
 publish_at: 2026-11-25T08:57
+cover: /media/blog/2748ccc9-b6ff-4622-8c05-bb9888ea1d3c.png
 ---
 Quem foi que disse que árvore de Natal precisa parecer cenário de filme americano? Fortaleza pegou uma rede de dormir e fez uma árvore de Natal. Uma rede, meu amigo. Aquele negócio que provavelmente tem na casa da tua avó.
 
