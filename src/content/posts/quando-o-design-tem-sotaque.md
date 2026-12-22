@@ -3,7 +3,7 @@ title: Quando o design tem sotaque
 summary: Fortaleza transformou uma rede de dormir em árvore de Natal. Enquanto
   isso, tem designer procurando referência na Escandinávia sem conhecer o
   artesanato da cidade vizinha. Bora conversar sobre essa nossa mania de achar
-  mais interessante tudo aquilo que vem de fora?"
+  mais interessante tudo aquilo que vem de fora?
 category: referencias
 status: published
 publish_at: 2026-11-25T08:57
